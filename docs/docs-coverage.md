@@ -410,6 +410,23 @@ Lista final: 37 páginas em seis grupos. Parte da lista da spec; o inventário a
 | Corrigido: Configurações › Voz avisa quando a tecla do ditado colide com uma ação | voice#atalho | coberto |
 | Corrigido: no Quadro, o cartão de uma pergunta mostra o fim dela | board#os-cartões | coberto |
 
+## 0.17.0
+
+| Item | Página | Situação |
+|---|---|---|
+| Menu do + no fim das abas de sessão | sessions#mais-jeitos-de-abrir-uma-sessão | coberto |
+| O menu lista Novo terminal, os agentes instalados e Nova sessão…, com a tecla de cada item | sessions#mais-jeitos-de-abrir-uma-sessão | coberto |
+| Começar de uma issue no menu do +, com até cinco issues atribuídas a você | issues#começar-de-uma-issue | coberto |
+| Num projeto sem serviço ligado, Ligar um serviço… abre Ajustes do projeto › Tarefas | sessions#mais-jeitos-de-abrir-uma-sessão | coberto |
+| O clique no + continua abrindo um terminal na hora | sessions#nova-sessão | coberto |
+| Claude Code sem pedir permissão | sessions#mais-jeitos-de-abrir-uma-sessão | coberto |
+| Retomar conversa quando o Claude Code de uma aba termina | sessions#retomar-a-conversa | coberto |
+| Corrigido: no Mac, o app percebe na hora quando o processo de uma sessão termina | sessions#retomar-a-conversa | coberto |
+| Corrigido: no Windows, o que se copia no terminal chega à área de transferência | sessions#copiar-do-terminal | coberto |
+| Corrigido: programas do terminal escrevem na área de transferência pela OSC 52, só com a janela em foco e o terminal na tela | sessions#copiar-do-terminal | coberto |
+| Corrigido: ler a área de transferência continua proibido | privacy-and-network#privacidade | coberto |
+| Corrigido: no Windows e no Linux, Control + Shift + C copia a seleção do terminal, e Shift + arrastar seleciona quando o programa captura o mouse | sessions#copiar-do-terminal | coberto |
+
 ## Configurações
 
 As abas, na ordem do app: Interface (Aparência, Workspace, Notificações), Código (Editor, Terminal, Arquivos), Agentes (Agentes, Contas de IA, Voz), Conexões (Integrações, Servidores MCP, Uso de IA, Privacidade e rede), Persisty (Atalhos, Conta, Sobre). A aba Conta só aparece com a sessão iniciada.
