@@ -45,6 +45,8 @@ No Windows, com a tela em escala de 125% ou 150%, o terminal das sessões podia 
 
 Ainda estão sendo conferidos em uso: no Windows e no Linux, colar arquivos de e para o sistema e o **Desfazer** da [exclusão](/docs/files#excluir); no Windows, o **Desfazer** da Lixeira e os avisos de arquivo em uso. O [mascote fora do app](/docs/mascot#fora-do-app) anda sobre as janelas no macOS e no Windows, e no Linux fica onde você o deixar.
 
+No Windows, o que se copia no terminal chega à área de transferência desde a 0.17.0, e isso ainda está sendo conferido numa máquina real. Para copiar, use <kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>C</kbd>; veja [Copiar do terminal](/docs/sessions#copiar-do-terminal).
+
 ## O que o Persisty ainda não faz
 
 - Trocar a conta de uma sessão no meio de um turno. A troca, pelo rodízio ou à mão pelo rodapé, espera a resposta terminar e também o que ela deixou rodando em segundo plano, como subagentes e comandos; veja [Trocar a conta de uma sessão](/docs/ai-accounts#trocar-a-conta-de-uma-sessão).

@@ -11,7 +11,7 @@ Persisty es local: [proyectos](/docs/projects-and-workspaces), [sesiones](/docs/
 
 Arriba en la pantalla, el grupo **Privacidad** (*Privacy*) dice que la **Telemetría** (*Telemetry*) está apagada, que los **Datos de las sesiones** (*Session data*) quedan en esta máquina y que las **Integraciones externas** (*External integrations*) son opcionales.
 
-El código, la salida de la terminal y los prompts nunca salen de tu máquina a través de Persisty, salvo los commits que tú mismo envías al remoto de tu repositorio git. Los agentes hablan con sus proveedores, y con los [servidores MCP](/docs/mcp-servers) que actives en el proyecto, como lo harían sin Persisty. El [dictado por voz](/docs/voice) corre en la computadora, y el audio no sale de ella.
+El código, la salida de la terminal y los prompts nunca salen de tu máquina a través de Persisty, salvo los commits que tú mismo envías al remoto de tu repositorio git. Los agentes hablan con sus proveedores, y con los [servidores MCP](/docs/mcp-servers) que actives en el proyecto, como lo harían sin Persisty. El [dictado por voz](/docs/voice) corre en la computadora, y el audio no sale de ella. Los programas de la terminal pueden escribir en el portapapeles, solo con Persisty en foco y la terminal en pantalla, pero nunca leerlo; mira [Copiar desde la terminal](/docs/sessions#copiar-desde-la-terminal).
 
 El sitio persisty.app usa Google Analytics solo después de que haces clic en **Aceptar** en el aviso de cookies. Eso vale para el sitio, no para la app. Más detalles en [Seguridad](/security) y en la [Política de privacidad](/privacy).
 

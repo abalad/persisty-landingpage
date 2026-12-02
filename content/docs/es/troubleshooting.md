@@ -45,6 +45,8 @@ En Windows, con la pantalla escalada al 125% o al 150%, la terminal de las sesio
 
 Todavía se están revisando en uso real: en Windows y Linux, pegar archivos desde y hacia el sistema y el **Deshacer** (*Undo*) de la [eliminación](/docs/files#eliminar); en Windows, el **Deshacer** de la Papelera de reciclaje y los avisos de archivo en uso. La [mascota fuera de la app](/docs/mascot#fuera-de-la-app) camina sobre las ventanas en macOS y Windows, y en Linux se queda donde la dejes.
 
+En Windows, lo que copias en la terminal llega al portapapeles desde la 0.17.0, y eso todavía se está verificando en una máquina real. Para copiar, usa <kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>C</kbd>; mira [Copiar desde la terminal](/docs/sessions#copiar-desde-la-terminal).
+
 ## Lo que Persisty todavía no hace
 
 - Cambiar la cuenta de una sesión en medio de un turno. El cambio, por la rotación o a mano desde el pie de la sesión, espera a que termine la respuesta y también lo que ella dejó corriendo en segundo plano, como subagentes y comandos; mira [Cambiar la cuenta de una sesión](/docs/ai-accounts#cambiar-la-cuenta-de-una-sesión).

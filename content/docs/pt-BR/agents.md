@@ -35,6 +35,8 @@ O estado vem dos **hooks** do próprio Claude: eventos que ele dispara ao começ
 
 Se o Claude Code mostrar o aviso de confiança da pasta ("Yes, I trust this folder"), ele aparece antes de qualquer hook. O Persisty não pula esse aviso: o estado fica desconhecido até você responder no terminal. Enquanto isso, a sessão aparece como **Parado**, e o Quadro diz **Sem notícias do agente**.
 
+**Claude Code sem pedir permissão**, no [menu do **+**](/docs/sessions#mais-jeitos-de-abrir-uma-sessão), abre a sessão com `--dangerously-skip-permissions`: o Claude Code não pede confirmação antes de cada comando ou edição. Quando o Claude Code de uma aba termina, **Retomar conversa** volta para a mesma conversa; veja [Retomar a conversa](/docs/sessions#retomar-a-conversa).
+
 ## Codex CLI
 
 O Codex CLI abre e persiste como qualquer sessão: ganha aba e linha no cartão do workspace, e, quando você reabre o Persisty, o terminal é reanexado se o processo dele ainda existir.

@@ -27,6 +27,8 @@ Depois, **Trocar** muda a conta ou o escopo, e **Desligar** desfaz o vínculo. S
 
 Na janela [**Nova sessão**](/docs/sessions#nova-sessão) (<kbd>⌘</kbd> <kbd>⇧</kbd> <kbd>N</kbd>), o grupo **Issue** tem **Começar de uma issue**. **Escolher issue** lista as issues abertas do que você ligou ao projeto, as atualizadas mais recentemente primeiro. **Minhas**, o padrão, mostra só as atribuídas a você, e **Todas abertas** mostra todas. A busca filtra por chave ou título o que já chegou, **Carregar mais** traz a próxima página, e **Atualizar** busca a lista de novo. Num projeto ainda sem serviço, **Ligar um serviço** abre a seção **Tarefas** ali mesmo.
 
+O [menu do **+**](/docs/sessions#mais-jeitos-de-abrir-uma-sessão), no fim das abas, também tem **Começar de uma issue**: até cinco das suas issues abertas, para abrir a janela já preenchida com uma delas, e **Escolher outra issue…** para a lista completa.
+
 A issue escolhida dá nome à sessão, como `ENG-123 Ajustar o login`, e preenche o **Pedido ao agente** com "Resolva a issue ENG-123: Ajustar o login", o link e a descrição. Edite o pedido se quiser: ele entra como o primeiro pedido, assim que o agente estiver pronto. Num **Terminal**, não há pedido, e a issue fica só vinculada à sessão. Antes de criar a sessão, **Trocar** escolhe outra issue, e **Tirar a issue** desfaz a escolha.
 
 Com a **Pasta própria (worktree)** ligada, o **Branch novo** também vem da issue: o nome que o Linear sugere ou, nos outros serviços, a chave e o título em minúsculas, sem acentos e ligados por hífen, como `eng-123-ajustar-o-login`, cortado numa palavra inteira até 60 caracteres. A pasta própria é do Pro; veja [Pasta própria](/docs/worktrees).
