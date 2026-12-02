@@ -45,6 +45,8 @@ On Windows, with the display scaled to 125% or 150%, a session's terminal could 
 
 Still being checked in real use: on Windows and Linux, pasting files to and from the system and **Undo** after a [delete](/docs/files#delete); on Windows, **Undo** from the Recycle Bin and the file-in-use notices. The [mascot outside the app](/docs/mascot#outside-the-app) walks on your windows on macOS and Windows, and on Linux it stays where you leave it.
 
+On Windows, what you copy in the terminal has reached the clipboard since 0.17.0, and this is still being checked on a real machine. To copy, use <kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>C</kbd>; see [Copying from the terminal](/docs/sessions#copying-from-the-terminal).
+
 ## What Persisty does not do yet
 
 - Switch a session's account in the middle of a turn. A switch, by rotation or by hand from the footer, waits for the answer to end and for what it left running in the background, such as subagents and commands; see [Switch a session's account](/docs/ai-accounts#switch-a-sessions-account).

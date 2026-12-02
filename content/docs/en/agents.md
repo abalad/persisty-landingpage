@@ -35,6 +35,8 @@ The state comes from Claude's own **hooks**: events it fires when it starts, whe
 
 If Claude Code shows the folder trust prompt ("Yes, I trust this folder"), the prompt comes before any hook. Persisty does not skip it: the state stays unknown until you answer in the terminal. Meanwhile the session shows as **Idle**, and the Board says **No word from the agent**.
 
+**Claude Code without permission prompts**, in the [**+** menu](/docs/sessions#more-ways-to-open-a-session), opens the session with `--dangerously-skip-permissions`: Claude Code does not ask for confirmation before each command or edit. When a tab's Claude Code ends, **Resume conversation** goes back to the same conversation; see [Resume the conversation](/docs/sessions#resume-the-conversation).
+
 ## Codex CLI
 
 Codex CLI opens and persists like any session: it gets a tab and a row in the workspace card, and, when you reopen Persisty, the terminal is reattached if its process still exists.

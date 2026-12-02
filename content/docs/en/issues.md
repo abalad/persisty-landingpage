@@ -27,6 +27,8 @@ Afterwards, **Change** switches the account or the scope, and **Unlink** removes
 
 In the [**New session**](/docs/sessions#new-session) window (<kbd>⌘</kbd> <kbd>⇧</kbd> <kbd>N</kbd>), the **Issue** group has **Start from an issue**. **Choose issue** lists the open issues of whatever you linked to the project, most recently updated first. **Mine**, the default, shows only those assigned to you, and **All open** shows them all. The search filters what has arrived by key or title, **Load more** brings the next page, and **Refresh** fetches the list again. In a project with no service yet, **Link a service** opens the **Tasks** section right there.
 
+The [**+** menu](/docs/sessions#more-ways-to-open-a-session), at the end of the tabs, also has **Start from an issue**: up to five of your open issues, to open the window already filled in with one of them, and **Pick another issue…** for the full list.
+
 The chosen issue names the session, such as `ENG-123 Fix the login`, and fills in **Request to the agent** with "Work on issue ENG-123: Fix the login", the link and the description. Edit the request if you like: it goes as the first request as soon as the agent is ready. In a **Terminal** there is no request, and the issue is only linked to the session. Before you create the session, **Change** picks another issue, and **Remove the issue** clears the choice.
 
 With **Own folder (worktree)** on, the **New branch** also comes from the issue: the name Linear suggests or, on the other services, the key and the title in lower case, without accents and joined by hyphens, such as `eng-123-fix-the-login`, cut at a whole word within 60 characters. The own folder is Pro; see [Own folder](/docs/worktrees).

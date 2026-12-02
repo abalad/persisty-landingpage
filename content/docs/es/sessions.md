@@ -1,6 +1,6 @@
 ---
 title: Sesiones y terminales
-description: Abrir, nombrar, cerrar y cambiar de sesión, el panel lateral con las herramientas de cada una y los enlaces en la terminal.
+description: Abrir, nombrar, cerrar, retomar y cambiar de sesión, el panel lateral con las herramientas de cada una, los enlaces y la copia en la terminal.
 group: start
 order: 3
 ---
@@ -9,7 +9,7 @@ Una sesión es una terminal de Persisty: un shell común o un agente, como Claud
 
 ## Nueva sesión
 
-Hay tres maneras de abrir una sesión en el workspace seleccionado. <kbd>⌘</kbd> <kbd>N</kbd>, o el **+** junto a las pestañas, abre una terminal en el momento. <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>N</kbd> abre directamente el [agente por defecto](/docs/agents#agente-por-defecto). <kbd>⌘</kbd> <kbd>⇧</kbd> <kbd>N</kbd> abre la ventana **Nueva sesión** (*New session*) con el agente por defecto ya elegido, y el **+** con <kbd>⌥</kbd> o <kbd>⇧</kbd> abre la misma ventana con **Terminal**. Sin un workspace seleccionado, o si falta su carpeta, <kbd>⌘</kbd> <kbd>N</kbd> y <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>N</kbd> también abren la ventana. En Windows y Linux, que están en versión preliminar, usa <kbd>Ctrl</kbd> en lugar de <kbd>⌘</kbd> en todas las teclas de esta página.
+Hay tres maneras de abrir una sesión en el workspace seleccionado. <kbd>⌘</kbd> <kbd>N</kbd>, o un clic en el **+** junto a las pestañas, abre una terminal en el momento; el puntero quieto sobre el **+** abre el [menú con las otras formas](#más-formas-de-abrir-una-sesión). <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>N</kbd> abre directamente el [agente por defecto](/docs/agents#agente-por-defecto). <kbd>⌘</kbd> <kbd>⇧</kbd> <kbd>N</kbd> abre la ventana **Nueva sesión** (*New session*) con el agente por defecto ya elegido, y el **+** con <kbd>⌥</kbd> o <kbd>⇧</kbd> abre la misma ventana con **Terminal**. Sin un workspace seleccionado, o si falta su carpeta, <kbd>⌘</kbd> <kbd>N</kbd> y <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>N</kbd> también abren la ventana. En Windows y Linux, que están en versión preliminar, usa <kbd>Ctrl</kbd> en lugar de <kbd>⌘</kbd> en todas las teclas de esta página.
 
 En la ventana, **Dónde** (*Where*) es un workspace del proyecto o **Sesión suelta** (*Standalone session*), que pide la **Carpeta** (*Folder*) donde se abre la terminal. **Qué** (*What*) es **Terminal**, **Claude Code** o **Codex CLI**; un agente que no está en tu computadora aparece como **no encontrado** (*not found*) y no se puede elegir. El **Nombre** (*Name*) viene con el agente y el workspace, como `Claude Code · api`, y es lo que muestra la pestaña. **Crear y abrir** (*Create and open*), o <kbd>↵</kbd>, abre la sesión, y <kbd>Esc</kbd> cierra la ventana.
 
@@ -17,11 +17,19 @@ En **Más opciones** (*More options*) están el **Modelo** (*Model*), solo en Cl
 
 En un workspace sin sesiones, la pantalla muestra la ruta de la carpeta y una lista corta: `terminal`, `claude`, `codex` y `options`. Las teclas <kbd>1</kbd>, <kbd>2</kbd> y <kbd>3</kbd> abren los tres primeros, y `options` abre la ventana **Nueva sesión**. Debajo vienen las sesiones de los otros workspaces del proyecto, para ir directo a una de ellas.
 
+## Más formas de abrir una sesión
+
+Deja el puntero quieto sobre el **+** de las pestañas medio segundo, haz clic derecho en él o, con él en foco, aprieta <kbd>↓</kbd>. Se abre el menú con las otras formas de abrir una sesión: **Nueva terminal** (*New terminal*), cada agente instalado, con el [agente por defecto](/docs/agents#agente-por-defecto) primero y marcado **predeterminado** (*default*), y **Nueva sesión…** (*New session…*), que abre la ventana con todas las opciones. Cada ítem muestra su tecla. El clic en el **+** sigue abriendo una terminal en el momento.
+
+Justo debajo de **Claude Code** está **Claude Code sin pedir permiso** (*Claude Code without permission prompts*). Abre Claude Code en el modo que no pide confirmación antes de cada comando o edición, el mismo de `claude --dangerously-skip-permissions`: el agente ejecuta comandos y cambia archivos sin preguntar. La pestaña sigue en ese modo cuando se retoma la conversación, hasta que cambies de modo en el propio Claude Code, con <kbd>⇧</kbd> <kbd>Tab</kbd>.
+
+**Empezar desde una issue** lista hasta cinco issues abiertas asignadas a ti en el servicio vinculado al proyecto: GitHub, Linear, Jira, ClickUp o Azure DevOps. Elegir una abre la ventana **Nueva sesión** ya completada, con el nombre, la rama y el pedido al agente. **Elegir otra issue…** (*Pick another issue…*) abre la lista completa. En un proyecto sin servicio vinculado, **Vincular un servicio…** (*Link a service…*) abre la sección **Tareas** (*Tasks*) de los ajustes del proyecto y, después de vincularlo, la lista. Mira [Issues](/docs/issues#empezar-desde-una-issue).
+
 ## Sesiones y pestañas
 
 Las pestañas de arriba son las sesiones del workspace seleccionado. Cada pestaña tiene el ícono del agente, el nombre y un punto con el estado; al pasar el puntero se ve el estado en palabras (mira [Los estados](/docs/agents#los-estados)). En una sesión de Claude Code, la pestaña muestra el nombre de la conversación mientras la sesión tenga el nombre que le dio Persisty. Un nombre que elegiste tú se queda.
 
-Para cambiar el nombre, haz doble clic en la pestaña o usa **Renombrar** (*Rename*) en el clic derecho. El mismo menú tiene **Mover a la izquierda** (*Move left*) y **Mover a la derecha** (*Move right*), cuando la pestaña puede ir hacia ese lado, **Abrir en** (*Open in*) con el nombre de tu IDE por defecto, como *Open in Cursor*, cuando hay uno, **Cerrar** (*Close*) y **Cerrar todas** (*Close all*). La **×** aparece sobre el punto al pasar el puntero. Cerrar pide confirmación, termina el proceso y quita la sesión; en una sesión con carpeta propia, Persisty pregunta antes qué hacer con la carpeta. No hay un botón para detener el proceso y conservar la sesión: para terminar el agente, sal de él en la propia terminal o cierra la pestaña.
+Para cambiar el nombre, haz doble clic en la pestaña o usa **Renombrar** (*Rename*) en el clic derecho. El mismo menú tiene **Mover a la izquierda** (*Move left*) y **Mover a la derecha** (*Move right*), cuando la pestaña puede ir hacia ese lado, **Abrir en** (*Open in*) con el nombre de tu IDE por defecto, como *Open in Cursor*, cuando hay uno, **Cerrar** (*Close*) y **Cerrar todas** (*Close all*). La **×** aparece sobre el punto al pasar el puntero. Cerrar pide confirmación, termina el proceso y quita la sesión; en una sesión con carpeta propia, Persisty pregunta antes qué hacer con la carpeta. No hay un botón para detener el proceso y conservar la sesión: para terminar el agente, sal de él en la propia terminal o cierra la pestaña. Después de que Claude Code termina, la pestaña ofrece **Retomar conversación** (*Resume conversation*); mira [Retomar la conversación](#retomar-la-conversación).
 
 Junto a las pestañas están también el selector de [comandos del workspace](/docs/commands), el botón **Tablero de sesiones** (*Session board*), que abre el [Tablero](/docs/board) (<kbd>⌘</kbd> <kbd>⇧</kbd> <kbd>O</kbd>), y, cuando el proyecto tiene sesiones sin proceso, **Restaurar N** (*Restore N*; mira [Restaurar todo](/docs/sessions-and-recovery#restaurar-todo)).
 
@@ -36,6 +44,10 @@ Encima de la terminal, el encabezado muestra solo información de la sesión: el
 Renombrar y cerrar están en la [pestaña de la sesión](#sesiones-y-pestañas), y el historial, en la barra de herramientas del borde derecho. Una sesión sin proceso muestra, en lugar de la terminal, **Sesión sin proceso.** (*Session has no process.*), el motivo y el botón **Reintentar** (*Try again*), que relanza la sesión; una sesión que todavía no se inició muestra **Iniciar** (*Start*). Mira [Volver después de un cuelgue](/docs/sessions-and-recovery#restaurar-todo).
 
 En la barra de abajo de la ventana están, de la sesión en foco, el modelo, el gasto estimado, el contexto, las ventanas de 5 h y 7 d, la carpeta y el proceso; mira [Uso, costo y cuota](/docs/usage-and-quota).
+
+## Retomar la conversación
+
+Cuando el Claude Code de una pestaña termina, con `/exit` o <kbd>⌃</kbd> <kbd>C</kbd>, Persisty lo nota al instante. En lugar de la terminal, la pestaña dice **Claude Code terminó.** (*Claude Code ended.*), y el botón **Retomar conversación** vuelve a la misma conversación con un clic. En una conversación en la que todavía no escribiste nada, el botón abre una conversación nueva. Una sesión que se detuvo por otro motivo sigue mostrando **Sesión sin proceso.** y **Reintentar**.
 
 ## Herramientas de la sesión
 
@@ -60,3 +72,9 @@ Las direcciones que empiezan con `http://`, `https://` o `www.` se vuelven enlac
 Las rutas completas que existen en el disco también se vuelven enlaces: las que empiezan con `/`, con `~/` o, en Windows, con la letra del disco, como `C:\`. <kbd>⌘</kbd> + clic muestra la ruta en el Finder: una carpeta se abre, y un archivo aparece seleccionado en su carpeta. Un `:12` o `:12:5` al final, como en un mensaje de error, queda fuera del enlace. Las rutas relativas, como `src/main.ts`, no se vuelven enlaces.
 
 En Windows y Linux, la tecla es <kbd>Ctrl</kbd>, y la ruta se abre en el Explorador de archivos o en el gestor de archivos.
+
+## Copiar desde la terminal
+
+En Mac, selecciona el texto y usa <kbd>⌘</kbd> <kbd>C</kbd>. En Windows y Linux, que están en versión preliminar, <kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>C</kbd> copia el texto seleccionado, y <kbd>Ctrl</kbd> <kbd>C</kbd>, sin <kbd>Shift</kbd>, sigue interrumpiendo el programa. Cuando el programa de la terminal captura el mouse, como Claude Code, selecciona con <kbd>Shift</kbd> + arrastrar.
+
+Los programas de la terminal también pueden escribir en el portapapeles, con la secuencia OSC 52, como hace Claude Code al copiar una selección. Persisty lo acepta solo con su ventana en foco y esa terminal en pantalla, y nunca deja que un programa lea el portapapeles por ese camino. En Windows, copiar todavía se está verificando en una máquina real.
