@@ -45,7 +45,9 @@ Verified on the real device; use these as facts for the docs once the launch is 
 Site work, each piece only when Remote launches or the app session asks:
 - `/account/devices` lists phones (`phones` without the revoked ones) next to computers. Its "Remover" button runs `update phones set revoked_at = now()` and never deletes. That takes the phone off the whole account (ends its session and revokes its links to every computer), and the button's copy must say so.
 - A `/r/pair` page. The QR is the universal link `https://persisty.app/r/pair#<pairing_id>.<secret>.<computer key>`, and the part after `#` never reaches the server. If the app isn't installed, the page says where to download it.
-- `/.well-known/apple-app-site-association` and `/.well-known/assetlinks.json`. The app session will ask for these once the phone app exists.
+- `/.well-known/apple-app-site-association` and `/.well-known/assetlinks.json`: done 2026-12-02 on branch `feat/remote-store-review`. Route handlers in `src/app/.well-known/` (static, `application/json`, no redirect) hold the app session's exact JSON, guarded by `tests/well-known.test.ts`; the proxy matcher names `\\.well-known`. assetlinks has two SHA-256 fingerprints: the Play signing key first, the upload key second.
+
+**Store review (2026-12-02):** the phone app went to Apple and Google review, and their reviewers read `/privacy`. The same branch gives the privacy policy (pt-BR/en/es) the section "No app de celular Persisty Remote" (what is kept for a phone, matching the stores' privacy forms; deletion at `/account/delete`) and calls the first section "No app do computador". No store names and no app link (`tests/copy.test.ts`). Left for launch with 0.18.0, on another branch: `/r/pair` with the store links, the Remote feature page and the docs.
 
 **Why:** planned ≠ available. The app session relayed the plan and said the site must not act before it's approved and released.
 

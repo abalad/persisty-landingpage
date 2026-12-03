@@ -1,6 +1,6 @@
 - [Publishing the site](publishing-the-site.md) — merge to main and push directly on the user's OK, abalad token inline, verify with vercel inspect
 - [Local toolchain](local-toolchain.md) — pnpm shim broken; node_modules/.bin with nvm node v24; installs via node …/pnpm/12.3.4/…/bin/pnpm.mjs; typegen after route changes
-- [Remote phone app plan](remote-phone-app-plan.md) — still Planned (internal beta: iPhone dev build, Android APK; answers questions from the phone since 2026-11-09); account deletion live at /account/delete since 2026-11-23; phones in /account/devices, /r/pair, .well-known; new migrations after 20261104090000
+- [Remote phone app plan](remote-phone-app-plan.md) — still Planned (internal beta: iPhone dev build, Android APK; answers questions from the phone since 2026-11-09); account deletion live at /account/delete since 2026-11-23; .well-known files and the privacy section for the store review on feat/remote-store-review (2026-12-02); phones in /account/devices and /r/pair at launch; new migrations after 20261104090000
 - [Short, direct flow copy](short-direct-flow-copy.md) — dialogs/flows: few words, no inner scroll, no empty areas, mascot speaks in a bubble
 - [Footer account switch](footer-account-switch-pending.md) — released in 0.10.0 (Pro); on /pro and in the docs since 2026-11-11
 - [Session tool bar](session-toolbar-pending.md) — released in 0.10.0; docs and every session mockup show it (main 2f5363b)
