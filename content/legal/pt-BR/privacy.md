@@ -1,12 +1,12 @@
 ---
 title: Política de privacidade
-description: Que dados o site, o app e o Persisty Cloud guardam, onde ficam, para quê e como apagar a conta.
-updated: 2026-11-19
+description: Que dados o site, os apps e o Persisty Cloud guardam, onde ficam, para quê e como apagar a conta.
+updated: 2026-12-02
 ---
 
-O Persisty foi feito para guardar o mínimo. O app funciona sem conta e sem internet, e o que você faz nele fica na sua máquina.
+O Persisty foi feito para guardar o mínimo. O app do computador funciona sem conta e sem internet, e o que você faz nele fica na sua máquina.
 
-## No app
+## No app do computador
 
 Projetos, sessões, histórico de terminal, notas e uso de IA ficam num banco local no seu computador. O Persisty não envia código, saída de terminal nem prompts para lugar nenhum, fora os commits que você mesmo manda enviar ao remoto dos seus repositórios git, e não tem telemetria.
 
@@ -71,6 +71,26 @@ Esses dados ficam no Supabase, na região de São Paulo. Usamos para manter a co
 O pagamento é processado pela Stripe; o Persisty não vê nem guarda dados de cartão.
 
 Os e-mails, como o código de acesso e os avisos da conta, saem pelo Resend.
+
+## No app de celular Persisty Remote
+
+O Persisty Remote, o app de celular do Persisty, funciona com a sua conta do Persisty Cloud. Quando você conecta um celular, guardamos:
+
+- o e-mail e o identificador da sua conta;
+- o identificador do celular, o modelo, o sistema e a versão do app;
+- a chave pública do celular, usada para cifrar o que vai entre ele e o seu computador;
+- o token de aviso, o código que a Apple ou o Google dão ao celular para os avisos chegarem a ele;
+- o idioma em que os avisos chegam e os tipos de aviso que você deixou ligados.
+
+Esses dados ficam no Supabase, na região de São Paulo, junto com os da conta. Usamos só para o app funcionar: ligar o celular à sua conta e aos seus computadores e mandar os avisos que você pediu. Não há rastreamento nem publicidade.
+
+A conversa das sessões, os pedidos e as perguntas vão cifrados entre o seu computador e o celular. Quem está no caminho, nós inclusive, não consegue ler, e esse conteúdo não é coletado.
+
+Quem entrega os avisos é a Apple, no iPhone, e o Google, no Android. O texto do aviso vai cifrado: eles entregam sem ler o que está escrito e veem só o tipo do aviso e quando ele foi mandado.
+
+A câmera serve só para ler o QR do computador, e a imagem não sai do celular. O Face ID, a digital ou a senha do aparelho, que o app pode pedir antes de permitir um pedido de uma sessão, são conferidos pelo próprio celular; o app só fica sabendo se deu certo.
+
+Excluir a conta, em [persisty.app/account/delete](/account/delete), apaga também os dados do celular. No app, **Excluir conta** abre essa mesma página.
 
 ## Seus direitos
 

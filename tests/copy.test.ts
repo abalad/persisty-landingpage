@@ -90,6 +90,23 @@ describe("site copy", () => {
     }
   });
 
+  it("the privacy policy covers the Persisty Remote phone app, without announcing it", () => {
+    const section = { "pt-BR": /^## No app de celular Persisty Remote$/m, en: /^## In the Persisty Remote phone app$/m, es: /^## En la app de celular Persisty Remote$/m } as const;
+    const lists = {
+      "pt-BR": [/identificador do celular/, /modelo/, /chave pública/, /token de aviso/, /tipos de aviso/, /não é coletado/, /câmera/, /Face ID/],
+      en: [/phone's identifier/, /model/, /public key/, /notification token/, /kinds of notification/, /is not collected/, /camera/, /Face ID/],
+      es: [/identificador del celular/, /modelo/, /clave pública/, /token de aviso/, /tipos de aviso/, /no se recopila/, /cámara/, /Face ID/],
+    } as const;
+    for (const locale of routing.locales) {
+      const text = readFileSync(`content/legal/${locale}/privacy.md`, "utf8");
+      expect(text, locale).toMatch(section[locale]);
+      for (const item of lists[locale]) expect(text, locale).toMatch(item);
+      expect(text, locale).toMatch(/\]\(\/account\/delete\)/);
+      // Remote is still planned: no store, no download, no pairing page.
+      expect(text, locale).not.toMatch(/App Store|Google Play|Play Store|TestFlight|apps\.apple\.com|play\.google\.com|\/r\/pair/i);
+    }
+  });
+
   it("cancelling never blames the person, and the 7-day refund is no longer asked by e-mail", async () => {
     const blame = /perder tudo|vai se arrepender|tem certeza que quer desistir|lose everything|regret|perderlo todo|arrepent/i;
     for (const locale of routing.locales) {

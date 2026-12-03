@@ -1,12 +1,12 @@
 ---
 title: Política de privacidad
-description: Qué datos guardan el sitio, la app y Persisty Cloud, dónde quedan, para qué y cómo eliminar la cuenta.
-updated: 2026-11-19
+description: Qué datos guardan el sitio, las apps y Persisty Cloud, dónde quedan, para qué y cómo eliminar la cuenta.
+updated: 2026-12-02
 ---
 
-Persisty se hizo para guardar lo mínimo. La app funciona sin cuenta y sin internet, y lo que haces en ella se queda en tu máquina.
+Persisty se hizo para guardar lo mínimo. La app de escritorio funciona sin cuenta y sin internet, y lo que haces en ella se queda en tu máquina.
 
-## En la app
+## En la app de escritorio
 
 Los proyectos, las sesiones, el historial de la terminal, las notas y el uso de IA quedan en una base de datos local en tu computadora. Persisty no envía código, salida de la terminal ni prompts a ninguna parte, salvo los commits que tú mismo envías al remoto de tus repositorios git, y no tiene telemetría.
 
@@ -71,6 +71,26 @@ Estos datos quedan en Supabase, en la región de São Paulo. Los usamos para man
 Los pagos los procesa Stripe; Persisty no ve ni guarda datos de tarjeta.
 
 Los e-mails, como el código de acceso y los avisos de la cuenta, salen por Resend.
+
+## En la app de celular Persisty Remote
+
+Persisty Remote, la app de celular de Persisty, funciona con tu cuenta de Persisty Cloud. Cuando conectas un celular, guardamos:
+
+- el e-mail y el identificador de tu cuenta;
+- el identificador del celular, el modelo, el sistema y la versión de la app;
+- la clave pública del celular, que sirve para cifrar lo que va entre él y tu computadora;
+- el token de aviso, el código que Apple o Google le dan al celular para que los avisos le lleguen;
+- el idioma en que llegan los avisos y los tipos de aviso que dejaste activados.
+
+Estos datos quedan en Supabase, en la región de São Paulo, junto con los de la cuenta. Los usamos solo para que la app funcione: vincular el celular a tu cuenta y a tus computadoras y enviar los avisos que pediste. No hay rastreo ni publicidad.
+
+La conversación de las sesiones, los pedidos y las preguntas van cifrados entre tu computadora y el celular. Nadie en el camino, ni siquiera nosotros, puede leerlos, y ese contenido no se recopila.
+
+Quien entrega los avisos es Apple, en el iPhone, y Google, en Android. El texto del aviso va cifrado: lo entregan sin leer lo que dice y ven solo el tipo de aviso y cuándo se envió.
+
+La cámara sirve solo para leer el QR de la computadora, y la imagen no sale del celular. Face ID, la huella o el código de bloqueo, que la app puede pedir antes de permitir un pedido de una sesión, los verifica el propio celular; la app solo sabe si salió bien.
+
+Eliminar la cuenta, en [persisty.app/es/account/delete](/account/delete), borra también los datos del celular. En la app, el botón para eliminar la cuenta abre esa misma página.
 
 ## Tus derechos
 

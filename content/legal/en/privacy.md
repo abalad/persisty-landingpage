@@ -1,12 +1,12 @@
 ---
 title: Privacy policy
-description: What data the website, the app and Persisty Cloud keep, where it is stored, what it is for and how to delete your account.
-updated: 2026-11-19
+description: What data the website, the apps and Persisty Cloud keep, where it is stored, what it is for and how to delete your account.
+updated: 2026-12-02
 ---
 
-Persisty is built to keep as little as possible. The app works without an account and without internet, and what you do in it stays on your machine.
+Persisty is built to keep as little as possible. The desktop app works without an account and without internet, and what you do in it stays on your machine.
 
-## In the app
+## In the desktop app
 
 Projects, sessions, terminal history, notes and AI usage stay in a local database on your computer. Persisty does not send code, terminal output or prompts anywhere, apart from the commits you yourself push to your git repositories' remotes, and it has no telemetry.
 
@@ -71,6 +71,26 @@ This data is stored in Supabase, in the São Paulo region. We use it to run the 
 Payment is processed by Stripe; Persisty does not see or store card details.
 
 E-mails, such as the sign-in code and account notices, are sent through Resend.
+
+## In the Persisty Remote phone app
+
+Persisty Remote, Persisty's phone app, works with your Persisty Cloud account. When you connect a phone, we keep:
+
+- your account's e-mail and identifier;
+- the phone's identifier, model, system and app version;
+- the phone's public key, used to encrypt what travels between it and your computer;
+- the notification token, the code Apple or Google gives the phone so that notifications can reach it;
+- the language notifications arrive in and the kinds of notification you left on.
+
+This data is stored in Supabase, in the São Paulo region, alongside your account. We use it only to make the app work: to link the phone to your account and your computers, and to send the notifications you asked for. There is no tracking and no advertising.
+
+Session conversations, requests and questions travel encrypted between your computer and the phone. No one along the way, us included, can read them, and this content is not collected.
+
+Notifications are delivered by Apple on iPhone and by Google on Android. The text of each notification is encrypted: Apple and Google deliver it without reading what it says, and see only its kind and when it was sent.
+
+The camera is used only to read the QR code on your computer, and the image never leaves the phone. Face ID, a fingerprint or the phone's passcode, which the app may ask for before allowing a request from a session, are checked by the phone itself; the app only learns whether it worked.
+
+Deleting your account, at [persisty.app/en/account/delete](/account/delete), also deletes the phone's data. In the app, **Delete account** opens that same page.
 
 ## Your rights
 
