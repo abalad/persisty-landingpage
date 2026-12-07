@@ -99,8 +99,10 @@ describe("plan catalog", () => {
   it("links features to their plan page", () => {
     const queue = planById("pro").features.find((f) => f.id === "requestQueue")!;
     expect(featureHref("pro", queue)).toBe("/pro#queue");
-    const remote = planById("pro").features.find((f) => f.id === "remote")!;
-    expect(featureHref("pro", remote)).toBe("/pro#roadmap");
+    const remote = planById("free").features.find((f) => f.id === "remote")!;
+    expect(featureHref("free", remote)).toBe("/free#roadmap");
+    // the Remote is in every plan, Free included: never sold with Pro (App Store 3.1.1)
+    expect(findFeature("remote")?.plan).toBe("free");
     expect(findFeature("teamBilling")?.plan).toBe("team");
   });
 
@@ -109,8 +111,8 @@ describe("plan catalog", () => {
     expect(ids).not.toContain("growth");
     expect(ids.some((id) => /runner/i.test(id))).toBe(false);
     expect(planById("team").features.filter((f) => f.id !== "teamBilling").every((f) => f.status === "planned")).toBe(true);
-    expect(planById("pro").features.filter((f) => f.status === "planned").map((f) => f.id)).toEqual(["remote", "autopilot", "nightShift", "sessionXray"]);
-    expect(planById("free").features.filter((f) => f.status === "planned").map((f) => f.id)).toEqual(["issueToSession", "bestOfN", "crossReview"]);
+    expect(planById("pro").features.filter((f) => f.status === "planned").map((f) => f.id)).toEqual(["autopilot", "nightShift", "sessionXray"]);
+    expect(planById("free").features.filter((f) => f.status === "planned").map((f) => f.id)).toEqual(["issueToSession", "bestOfN", "crossReview", "remote"]);
   });
 
   it("puts at most six of a plan's own features in the menu, available first", () => {

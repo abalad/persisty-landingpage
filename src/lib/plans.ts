@@ -44,6 +44,8 @@ export const PLANS: Plan[] = [
       planned("issueToSession"),
       planned("bestOfN"),
       planned("crossReview"),
+      // In every plan since 2026-12-04 (the App Store's 3.1.1); planned until the stores publish it.
+      planned("remote"),
     ],
   },
   {
@@ -56,7 +58,6 @@ export const PLANS: Plan[] = [
       available("verifyOnFinish", "verify"),
       available("worktrees", "worktree"),
       available("offlineLicense", "license"),
-      planned("remote"),
       planned("autopilot"),
       planned("nightShift"),
       planned("sessionXray"),
@@ -84,7 +85,7 @@ export const SHOWN_PLANS: Plan[] = PLANS.filter((p) => (SHOWN_PLAN_IDS as readon
 /** What the features menu lists for each plan: at most six, available first. */
 export const MENU_FEATURES: Record<ShownPlanId, string[]> = {
   free: ["recovery", "projects", "agentStates", "editorGit", "voice", "trackers"],
-  pro: ["accountRotation", "requestQueue", "restorePoints", "verifyOnFinish", "worktrees", "remote"],
+  pro: ["accountRotation", "requestQueue", "restorePoints", "verifyOnFinish", "worktrees", "offlineLicense"],
   team: ["teamBilling", "teamBoard", "budgets", "observability", "teamMemory", "policies"],
 };
 
