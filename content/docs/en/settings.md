@@ -18,6 +18,7 @@ Theme, language and the mascot.
 | [**Mascot in the terminal**](/docs/mascot#in-the-terminal) | on. With the mascot outside the app, the terminal's one goes away |
 | [**Mascot outside the app**](/docs/mascot#outside-the-app) | off |
 | [**The mascot walks on your windows**](/docs/mascot#outside-the-app) | on. Applies with the mascot outside the app |
+| [**Keep the screen on**](/docs/mascot#keep-the-screen-on) | on. Applies with the mascot outside the app: the screen doesn't turn off or lock on its own, and the computer doesn't sleep when idle |
 
 ## Workspace
 

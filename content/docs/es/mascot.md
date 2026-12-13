@@ -31,7 +31,15 @@ Cuando una sesión te necesita y Persisty no está en foco, la mascota sube, mue
 
 Un clic en la mascota abre un globo. En **Te necesita** (*Needs you*) están las sesiones que esperan, de la espera más antigua a la más nueva, con lo que pidieron, desde hace cuánto y el botón **Abrir** (*Open*); las que no caben van al [Tablero](/docs/board), en un elemento como **+2 en el Tablero** (*+2 on the Board*). En **Avisos** (*Notices*) están las sesiones que terminaron o dieron error, con **Ok** para quitar una y **Limpiar** (*Clear*) para quitarlas todas.
 
-Arriba del globo están **Abrir el Tablero** (*Open the Board*), la campana y **Ocultar mascota**, que apaga la mascota fuera de la app. La campana enciende **No molestar** (*Do not disturb*): la mascota deja de subir y de hablar, pero la cuenta sigue. **Volver a avisar** (*Notify me again*), en la misma campana, lo deshace.
+Arriba del globo están **Abrir el Tablero** (*Open the Board*), la campana, la taza de [**Mantener la pantalla encendida**](#mantener-la-pantalla-encendida) y **Ocultar mascota**, que apaga la mascota fuera de la app. La campana enciende **No molestar** (*Do not disturb*): la mascota deja de subir y de hablar, pero la cuenta sigue. **Volver a avisar** (*Notify me again*), en la misma campana, lo deshace.
+
+## Mantener la pantalla encendida
+
+Mientras la mascota esté fuera de la app, la pantalla no se apaga ni se bloquea sola, y la computadora no se suspende por inactividad, para que sigas tus sesiones desde lejos. La configuración de energía de la computadora no cambia: guardar la mascota, desactivar la opción o cerrar Persisty devuelve todo a la normalidad al instante.
+
+Viene activada. Desactívala con la taza de arriba del globo (*Let the screen sleep*) o en **Configuración › Apariencia › Mantener la pantalla encendida** (*Settings › Appearance › Keep the screen on*), que solo está disponible con la mascota fuera de la app. Como la pantalla no se bloquea sola, guarda la mascota o bloquea la pantalla antes de alejarte.
+
+En Linux, el pedido va a GNOME, a KDE y a los entornos con gestor de energía, como XFCE. En KDE, que la computadora no se suspenda todavía no se verificó en una máquina real.
 
 ## Plan y límites
 

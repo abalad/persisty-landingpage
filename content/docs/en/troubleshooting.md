@@ -29,7 +29,7 @@ The queue only sends while Persisty is open and the agent is waiting for its nex
 
 If the session header says "Out of quota", the queue is waiting for the account to renew. If it says "The last turn failed", the queue waits until a turn ends well. Either way, **Let the queue go now**, at the top of the queue, lets the requests through; see [When the quota runs out](/docs/ai-accounts#when-the-quota-runs-out).
 
-Requests go in order, and the ones below show "waiting for no. 1". If no. 1 is set to **From a chosen time** or **When the 5-hour window renews**, the whole queue waits for that time. The queue also waits while you edit a request ("Editing no. 2: the queue waits"; after 15 minutes untouched, it moves again) and while an account switch is pending (the footer says **switches when the answer ends**). In a session of a project pinned to an account, nothing goes while the session runs on another account, and **Let the queue go now** does not change that. Also check that the queue is not paused. More in [When each request goes](/docs/queue#when-each-request-goes).
+Requests go in order, and the ones below show "waiting for no. 1". If no. 1 is set to **From a chosen time** or **When the 5-hour window renews**, the whole queue waits for that time. The queue also waits while you edit a request ("Editing no. 2: the queue waits"; after 15 minutes untouched, it moves again) and while an account switch is pending (the footer says **switches when the answer ends** or **switches when the background work ends**). In a session of a project pinned to an account, nothing goes while the session runs on another account, and **Let the queue go now** does not change that. Also check that the queue is not paused. More in [When each request goes](/docs/queue#when-each-request-goes).
 
 ## Windows and Linux
 
@@ -43,13 +43,13 @@ On Windows, with the display scaled to 125% or 150%, a session's terminal could 
 
 [**Add workspace**](/docs/projects-and-workspaces#add-a-workspace) accepts the folder you pick on Windows, such as `C:\...`, and a [**New session**](/docs/sessions#new-session) in a Windows workspace opens normally since 0.9.1.
 
-Still being checked in real use: on Windows and Linux, pasting files to and from the system and **Undo** after a [delete](/docs/files#delete); on Windows, **Undo** from the Recycle Bin and the file-in-use notices. The [mascot outside the app](/docs/mascot#outside-the-app) walks on your windows on macOS and Windows, and on Linux it stays where you leave it.
+Still being checked in real use: on Windows and Linux, pasting files to and from the system and **Undo** after a [delete](/docs/files#delete); on Windows, **Undo** from the Recycle Bin and the file-in-use notices. The [mascot outside the app](/docs/mascot#outside-the-app) walks on your windows on macOS and Windows, and on Linux it stays where you leave it. On Linux with KDE, the computer not sleeping with the [screen kept on](/docs/mascot#keep-the-screen-on) is still being checked too.
 
 On Windows, what you copy in the terminal has reached the clipboard since 0.17.0, and this is still being checked on a real machine. To copy, use <kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>C</kbd>; see [Copying from the terminal](/docs/sessions#copying-from-the-terminal).
 
 ## What Persisty does not do yet
 
-- Switch a session's account in the middle of a turn. A switch, by rotation or by hand from the footer, waits for the answer to end and for what it left running in the background, such as subagents and commands; see [Switch a session's account](/docs/ai-accounts#switch-a-sessions-account).
+- Switch a session's account in the middle of a turn. A switch, by rotation or by hand from the footer, waits for the answer to end and for what it left running in the background, such as subagents and commands, unless you choose the same account again; see [Switch a session's account](/docs/ai-accounts#switch-a-sessions-account).
 - Integrations with analytics tools.
 - Split the terminal into side-by-side panes.
 - In the editor, move code to a file you pick, and rename a Rust module's file from the `mod` name in the code; see [Usages, rename and refactor](/docs/usages-and-refactoring#plan-and-limits).

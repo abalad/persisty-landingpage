@@ -18,6 +18,7 @@ Tema, idioma y la mascota.
 | [**Mascota en la terminal**](/docs/mascot#en-la-terminal) (*Mascot in the terminal*) | encendido. Con la mascota fuera de la app, la de la terminal desaparece |
 | [**Mascota fuera de la app**](/docs/mascot#fuera-de-la-app) (*Mascot outside the app*) | apagado |
 | [**La mascota camina sobre tus ventanas**](/docs/mascot#fuera-de-la-app) (*The mascot walks on your windows*) | encendido. Vale con la mascota fuera de la app |
+| [**Mantener la pantalla encendida**](/docs/mascot#mantener-la-pantalla-encendida) (*Keep the screen on*) | encendido. Vale con la mascota fuera de la app: la pantalla no se apaga ni se bloquea sola, y la computadora no se suspende por inactividad |
 
 ## Workspace
 
