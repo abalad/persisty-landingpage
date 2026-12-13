@@ -27,6 +27,8 @@ When Claude Code finishes its answer but leaves a subagent or a command in the b
 
 A subagent counts as work while it shows signs of life, for up to 2 hours without news from it. A background command, such as a dev server, sends no news: it counts for 10 minutes after the answer ends. After that, the session shows the state Claude Code stopped in.
 
+Only what an answer does counts as work. When something outside the conversation uses a connector in Claude Code, such as a plugin that looks up the issue in focus on Jira every so often, the session stays in the state it was in.
+
 ## Claude Code
 
 Each Claude Code session opens with a conversation id that Persisty chooses (`--session-id`). Persisty uses it to resume the same conversation, with `--resume`, when the session comes back after a restart; see [Coming back after a crash](/docs/sessions-and-recovery).
