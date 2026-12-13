@@ -17,7 +17,7 @@ Las sesiones que se cayeron vuelven solas cuando su regla lo indica: **Relanzar 
 
 Después de un reinicio, **ningún proceso sobrevive**, en ninguna app. Lo que hace Persisty es relanzar cada sesión a partir de lo que guardó sobre ella.
 
-- Las sesiones de **Claude Code** vuelven con `claude --resume` en la misma conversación, en el mismo modo de permisos y en la carpeta donde está guardada la conversación. Si Claude Code estaba trabajando en un worktree suyo (`.claude/worktrees/…`) que todavía existe, vuelve en ese worktree cuando la conversación empezó ahí, y en la carpeta de la sesión cuando empezó en la carpeta de la sesión. Cuando el propio Claude Code confirma la retomada, el informe dice **Agente retomado** (*Agent resumed*).
+- Las sesiones de **Claude Code** vuelven con `claude --resume` en la misma conversación, en el mismo modo de permisos y en la carpeta donde está guardada la conversación: un worktree de Claude Code (`.claude/worktrees/…`) que todavía existe, si la conversación empezó ahí; si no, la carpeta de la sesión. Cuando el propio Claude Code confirma la retomada, el informe dice **Agente retomado** (*Agent resumed*).
 - Las sesiones de **Codex CLI** vuelven como una terminal común en su carpeta, sin Codex: por defecto, Persisty no se entera de qué conversación retomar. El informe dice **Relanzada** (*Relaunched*), como en cualquier sesión de agente sin conversación registrada.
 - Las **terminales** vuelven como un shell en la misma carpeta. El comando inicial (por ejemplo `pnpm dev`) solo se escribe cuando se crea la sesión; en un relanzamiento no se ejecuta de nuevo.
 

@@ -27,7 +27,7 @@ Cuando Claude Code termina la respuesta pero deja un subagente o un comando en s
 
 Un subagente cuenta como trabajo mientras da señales de vida, hasta 2 horas sin noticias suyas. Un comando en segundo plano, como un servidor de desarrollo, no da noticias: cuenta durante 10 minutos después de que termina la respuesta. Pasado ese tiempo, la sesión muestra el estado en que se quedó Claude Code.
 
-Solo lo que hace una respuesta cuenta como trabajo. Cuando algo fuera de la conversación usa un conector en Claude Code, como un plugin que busca la issue en foco en Jira cada tanto, la sesión se queda en el estado en que estaba.
+Solo lo que hace una respuesta cuenta como trabajo. Cuando algo fuera de la conversación usa un conector en Claude Code, como un plugin que busca la issue en foco en Jira de vez en cuando, la sesión se queda en el estado en que estaba.
 
 ## Claude Code
 

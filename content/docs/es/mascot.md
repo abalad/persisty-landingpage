@@ -37,9 +37,9 @@ Arriba del globo están **Abrir el Tablero** (*Open the Board*), la campana, la 
 
 Mientras la mascota esté fuera de la app, la pantalla no se apaga ni se bloquea sola, y la computadora no se suspende por inactividad, para que sigas tus sesiones desde lejos. La configuración de energía de la computadora no cambia: guardar la mascota, desactivar la opción o cerrar Persisty devuelve todo a la normalidad al instante.
 
-Viene activada. Desactívala con la taza de arriba del globo (*Let the screen sleep*) o en **Configuración › Apariencia › Mantener la pantalla encendida** (*Settings › Appearance › Keep the screen on*), que solo está disponible con la mascota fuera de la app. Como la pantalla no se bloquea sola, guarda la mascota o bloquea la pantalla antes de alejarte.
+Viene activada. Desactívala con la taza de arriba del globo (**Dejar que la pantalla se apague**, *Let the screen sleep*) o en **Configuración › Apariencia › Mantener la pantalla encendida** (*Settings › Appearance › Keep the screen on*), que solo está disponible con la mascota fuera de la app. Como la pantalla no se bloquea sola, guarda la mascota o bloquea la pantalla antes de alejarte.
 
-En Linux, el pedido va a GNOME, a KDE y a los entornos con gestor de energía, como XFCE. En KDE, que la computadora no se suspenda todavía no se verificó en una máquina real.
+En Linux, el pedido va a GNOME, a KDE y a los entornos con gestor de energía, como XFCE. En KDE, todavía no se verificó en una máquina real que la computadora deje de suspenderse.
 
 ## Plan y límites
 

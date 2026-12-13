@@ -43,7 +43,7 @@ On Windows, with the display scaled to 125% or 150%, a session's terminal could 
 
 [**Add workspace**](/docs/projects-and-workspaces#add-a-workspace) accepts the folder you pick on Windows, such as `C:\...`, and a [**New session**](/docs/sessions#new-session) in a Windows workspace opens normally since 0.9.1.
 
-Still being checked in real use: on Windows and Linux, pasting files to and from the system and **Undo** after a [delete](/docs/files#delete); on Windows, **Undo** from the Recycle Bin and the file-in-use notices. The [mascot outside the app](/docs/mascot#outside-the-app) walks on your windows on macOS and Windows, and on Linux it stays where you leave it. On Linux with KDE, the computer not sleeping with the [screen kept on](/docs/mascot#keep-the-screen-on) is still being checked too.
+Still being checked in real use: on Windows and Linux, pasting files to and from the system and **Undo** after a [delete](/docs/files#delete); on Windows, **Undo** from the Recycle Bin and the file-in-use notices. The [mascot outside the app](/docs/mascot#outside-the-app) walks on your windows on macOS and Windows, and on Linux it stays where you leave it. On Linux with KDE, whether the computer stops sleeping with the [screen kept on](/docs/mascot#keep-the-screen-on) is still being checked too.
 
 On Windows, what you copy in the terminal has reached the clipboard since 0.17.0, and this is still being checked on a real machine. To copy, use <kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>C</kbd>; see [Copying from the terminal](/docs/sessions#copying-from-the-terminal).
 

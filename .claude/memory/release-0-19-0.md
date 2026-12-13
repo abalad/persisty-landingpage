@@ -14,4 +14,6 @@ On 2026-12-13 the user asked the app session to "enviar uma versão nova inclusi
 
 - 0.19.1, same day (user's "sim" to installing and releasing): a connector's tool called outside any answer (a Jira lookup every 10 minutes by a plugin's panel) no longer leaves idle sessions on Working. Changelog in three languages, a paragraph in agents#trabalho-em-segundo-plano, inventory section 0.19.1; worktree `persist-landingpage-release-0.19.1`.
 
+- Copy review by the site session, 2026-12-13 (branch `copy/0.18-0.19-review`, pushed only on the user's OK): shorter bold lines in 0.18.1 and 0.19.1, "de verdade" replaced by "numa máquina real", the pt-BR sentence ending in "para" (stops) rewritten, "Claude Code" instead of "Claude" in the switch paragraph, the resume rule in sessions-and-recovery said once, the missing Spanish labels added. Facts unchanged; labels checked against the app at v0.19.1.
+
 Related: [[release-0-17-0]], [[publishing-the-site]]

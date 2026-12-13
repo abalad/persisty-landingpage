@@ -43,7 +43,7 @@ No Windows, com a tela em escala de 125% ou 150%, o terminal das sessões podia 
 
 [**Adicionar workspace**](/docs/projects-and-workspaces#adicionar-workspace) aceita a pasta escolhida no Windows, como `C:\...`, e uma [**Nova sessão**](/docs/sessions#nova-sessão) num workspace do Windows abre normalmente desde a 0.9.1.
 
-Ainda estão sendo conferidos em uso: no Windows e no Linux, colar arquivos de e para o sistema e o **Desfazer** da [exclusão](/docs/files#excluir); no Windows, o **Desfazer** da Lixeira e os avisos de arquivo em uso. O [mascote fora do app](/docs/mascot#fora-do-app) anda sobre as janelas no macOS e no Windows, e no Linux fica onde você o deixar. No Linux com KDE, o computador sem suspender com a [tela acesa](/docs/mascot#manter-a-tela-acesa) também ainda está sendo conferido.
+Ainda estão sendo conferidos em uso: no Windows e no Linux, colar arquivos de e para o sistema e o **Desfazer** da [exclusão](/docs/files#excluir); no Windows, o **Desfazer** da Lixeira e os avisos de arquivo em uso. O [mascote fora do app](/docs/mascot#fora-do-app) anda sobre as janelas no macOS e no Windows, e no Linux fica onde você o deixar. No Linux com KDE, também ainda está sendo conferido se o computador deixa de suspender com a [tela acesa](/docs/mascot#manter-a-tela-acesa).
 
 No Windows, o que se copia no terminal chega à área de transferência desde a 0.17.0, e isso ainda está sendo conferido numa máquina real. Para copiar, use <kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>C</kbd>; veja [Copiar do terminal](/docs/sessions#copiar-do-terminal).
 

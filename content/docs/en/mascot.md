@@ -37,9 +37,9 @@ At the top of the balloon are **Open the Board**, the bell, the cup of [**Keep t
 
 While the mascot is outside the app, the screen doesn't turn off or lock on its own, and the computer doesn't sleep when idle, so you can follow your sessions from across the room. Your power settings don't change: putting the mascot away, turning the option off or quitting Persisty sets everything back to normal right away.
 
-It comes on. Turn it off with the cup at the top of the balloon (**Let the screen sleep**) or in **Settings › Appearance › Keep the screen on**, which is only available with the mascot outside the app. Since the screen doesn't lock on its own, put the mascot away or lock the screen before you step away.
+It's on by default. Turn it off with the cup at the top of the balloon (**Let the screen sleep**) or in **Settings › Appearance › Keep the screen on**, which is only available with the mascot outside the app. Since the screen doesn't lock on its own, put the mascot away or lock the screen before you step away.
 
-On Linux, the request goes to GNOME, KDE and desktops with a power manager, such as XFCE. On KDE, the computer not sleeping hasn't been checked on a real machine yet.
+On Linux, the request goes to GNOME, KDE and desktops with a power manager, such as XFCE. On KDE, whether the computer really stops sleeping hasn't been checked on a real machine yet.
 
 ## Plan and limits
 
