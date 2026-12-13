@@ -458,6 +458,13 @@ Lista final: 37 páginas em seis grupos. Parte da lista da spec; o inventário a
 | Corrigido: o trabalho em segundo plano deixa de segurar a troca depois de 10 minutos (comandos e monitores) ou 2 horas (subagentes) sem sinal de vida | ai-accounts#trocar-a-conta-de-uma-sessão | coberto |
 | Corrigido: o Claude Code que trabalhava num worktree dele volta na pasta onde a conversa está guardada, ao restaurar, trocar de conta ou no rodízio | sessions-and-recovery#reiniciar-ou-travar-o-computador | coberto |
 
+## 0.19.1
+
+| Item | Página | Situação |
+|---|---|---|
+| Corrigido: um conector usado fora da conversa (um plugin que procura a issue no Jira) não deixa a sessão em Trabalhando | agents#trabalho-em-segundo-plano | coberto |
+| As sessões que estavam presas assim voltam ao estado certo ao abrir o Persisty | agents#trabalho-em-segundo-plano | coberto |
+
 ## Configurações
 
 As abas, na ordem do app: Interface (Aparência, Workspace, Notificações), Código (Editor, Terminal, Arquivos), Agentes (Agentes, Contas de IA, Voz), Conexões (Integrações, Servidores MCP, Uso de IA, Privacidade e rede), Persisty (Atalhos, Conta, Sobre). A aba Conta só aparece com a sessão iniciada.

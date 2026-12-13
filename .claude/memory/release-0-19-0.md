@@ -12,4 +12,6 @@ On 2026-12-13 the user asked the app session to "enviar uma versão nova inclusi
 - Docs: mascot (new section "Manter a tela acesa"), settings (Aparência row), projects-and-workspaces (new section "Remover um workspace"), ai-accounts (switch held by background work, choose again to switch now, 10 min / 2 h), sessions-and-recovery (the folder where the conversation is kept), troubleshooting (queue waits on the background switch; KDE unverified), PRODUCT.md, the inventory sections 0.18.0, 0.18.1 and 0.19.0.
 - No video changed: the X only shows on hover, and the keep-awake cup is a small icon in the balloon.
 
+- 0.19.1, same day (user's "sim" to installing and releasing): a connector's tool called outside any answer (a Jira lookup every 10 minutes by a plugin's panel) no longer leaves idle sessions on Working. Changelog in three languages, a paragraph in agents#trabalho-em-segundo-plano, inventory section 0.19.1; worktree `persist-landingpage-release-0.19.1`.
+
 Related: [[release-0-17-0]], [[publishing-the-site]]

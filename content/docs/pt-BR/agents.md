@@ -27,6 +27,8 @@ Quando o Claude Code termina a resposta mas deixa um subagente ou um comando em 
 
 Um subagente conta como trabalho enquanto dá sinal de vida, até 2 horas sem notícias dele. Um comando em segundo plano, como um servidor de desenvolvimento, não dá notícias: conta por 10 minutos depois do fim da resposta. Passado esse tempo, a sessão mostra o estado em que o Claude Code parou.
 
+Só o que uma resposta faz conta como trabalho. Quando algo fora da conversa usa um conector no Claude Code, como um plugin que procura a issue em foco no Jira de tempos em tempos, a sessão continua no estado em que estava.
+
 ## Claude Code
 
 Cada sessão do Claude Code abre com um id de conversa escolhido pelo Persisty (`--session-id`). É com ele que o Persisty retoma a mesma conversa, com `--resume`, quando a sessão volta depois de um reinício; veja [Voltar depois de travar](/docs/sessions-and-recovery).
