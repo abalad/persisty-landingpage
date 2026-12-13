@@ -49,7 +49,11 @@ Un workspace sin sesiones muestra la ruta de la carpeta y los atajos para abrir 
 
 La tarjeta **Sueltas** (*Standalone*) guarda las sesiones que no pertenecen a ningún workspace, abiertas en cualquier carpeta, y aparece cuando hay alguna o cuando el proyecto todavía no tiene workspaces. <kbd>⌘</kbd> <kbd>J</kbd> contrae la franja a íconos cuando quieres más espacio para la terminal.
 
-Para sacar un workspace del proyecto, usa **Quitar del proyecto** (*Remove from project*) en el panel **Detalles** (*Details*), o **Quitar workspace** (*Remove workspace*) en la pantalla de un workspace sin sesiones. Los archivos de la carpeta no cambian.
+## Quitar un workspace
+
+Para sacar un workspace del proyecto, pasa el mouse por su tarjeta, en la franja de abajo, y haz clic en la X, o haz clic derecho en la tarjeta y elige **Quitar del proyecto** (*Remove from project*). El mismo menú tiene **Abrir en** (*Open in*) tu [IDE por defecto](/docs/files#abrir-en), cuando hay una, y **Mostrar en Finder** (*Reveal in Finder*; en Windows, *Show in File Explorer*; en Linux, *Open in File Manager*). **Quitar del proyecto** en el panel **Detalles** (*Details*) y **Quitar workspace** (*Remove workspace*) en la pantalla de un workspace sin sesiones hacen lo mismo. La tarjeta **Sueltas** (*Standalone*) no tiene X ni ese menú.
+
+Antes de quitarlo, Persisty pregunta. Si el workspace tiene sesiones abiertas, la confirmación dice cuántas se van a cerrar, y lo que esté en ejecución en ellas se detiene. Los archivos de la carpeta no cambian, y los worktrees de las sesiones quedan en el disco. Si una sesión no se cierra, el workspace queda en el proyecto y el motivo aparece en pantalla.
 
 ## Agregar workspace
 

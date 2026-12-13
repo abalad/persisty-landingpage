@@ -1,5 +1,89 @@
 [
   {
+    "version": "0.18.1",
+    "date": "2026-12-03",
+    "files": [
+      {
+        "platform": "mac",
+        "kind": "dmg",
+        "arch": "universal",
+        "name": "Persisty_0.18.1_universal.dmg",
+        "url": "https://github.com/abalad/persisty-releases/releases/download/v0.18.1/Persisty_0.18.1_universal.dmg",
+        "size": 38827774,
+        "sha256": "18aeae08b27790af13818f7539e5ff38c786b76b79e33ca4707e427cf24506f7"
+      },
+      {
+        "platform": "windows",
+        "kind": "nsis",
+        "arch": "x64",
+        "name": "Persisty_0.18.1_x64-setup.exe",
+        "url": "https://github.com/abalad/persisty-releases/releases/download/v0.18.1/Persisty_0.18.1_x64-setup.exe",
+        "size": 11428365,
+        "sha256": "0f2ef037cde6562b1f9b4b0188dc567d3d5b163d9404c197b53155a1873293bc"
+      },
+      {
+        "platform": "linux",
+        "kind": "appimage",
+        "arch": "x64",
+        "name": "Persisty_0.18.1_amd64.AppImage",
+        "url": "https://github.com/abalad/persisty-releases/releases/download/v0.18.1/Persisty_0.18.1_amd64.AppImage",
+        "size": 97958392,
+        "sha256": "b80fc86376737e311c3c441a02a5233b31e86d615d3bd014dda0a29fdf14381c"
+      },
+      {
+        "platform": "linux",
+        "kind": "deb",
+        "arch": "x64",
+        "name": "Persisty_0.18.1_amd64.deb",
+        "url": "https://github.com/abalad/persisty-releases/releases/download/v0.18.1/Persisty_0.18.1_amd64.deb",
+        "size": 21643732,
+        "sha256": "601c7b30014f6816ee32372e3922157f33af3ea744f7c0a30f46497b019dae9b"
+      }
+    ]
+  },
+  {
+    "version": "0.18.0",
+    "date": "2026-12-03",
+    "files": [
+      {
+        "platform": "mac",
+        "kind": "dmg",
+        "arch": "universal",
+        "name": "Persisty_0.18.0_universal.dmg",
+        "url": "https://github.com/abalad/persisty-releases/releases/download/v0.18.0/Persisty_0.18.0_universal.dmg",
+        "size": 38827383,
+        "sha256": "04d6050d4c0fb942a6f2dc51f2bc5be138c192e03e824b315db985d07dd322fa"
+      },
+      {
+        "platform": "windows",
+        "kind": "nsis",
+        "arch": "x64",
+        "name": "Persisty_0.18.0_x64-setup.exe",
+        "url": "https://github.com/abalad/persisty-releases/releases/download/v0.18.0/Persisty_0.18.0_x64-setup.exe",
+        "size": 11425935,
+        "sha256": "a65d294f44b23cec60d037e87b65422c0dd86ac6fcd43099c6eebfe1a37f740d"
+      },
+      {
+        "platform": "linux",
+        "kind": "appimage",
+        "arch": "x64",
+        "name": "Persisty_0.18.0_amd64.AppImage",
+        "url": "https://github.com/abalad/persisty-releases/releases/download/v0.18.0/Persisty_0.18.0_amd64.AppImage",
+        "size": 97950200,
+        "sha256": "e90f92abf49fb2547a43a6ea1270ba96c28e656ca9a573ed0b95a563c5536d05"
+      },
+      {
+        "platform": "linux",
+        "kind": "deb",
+        "arch": "x64",
+        "name": "Persisty_0.18.0_amd64.deb",
+        "url": "https://github.com/abalad/persisty-releases/releases/download/v0.18.0/Persisty_0.18.0_amd64.deb",
+        "size": 21649398,
+        "sha256": "e02b4fe47f857459c110d72607d48914b0d6edf978d27b660b44f414fce02007"
+      }
+    ]
+  },
+  {
     "version": "0.17.0",
     "date": "2026-12-01",
     "files": [

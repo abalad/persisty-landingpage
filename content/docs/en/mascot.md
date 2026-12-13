@@ -31,7 +31,15 @@ When a session asks for you and Persisty is not in focus, the mascot rises, show
 
 A click on the mascot opens a balloon. Under **Needs you** are the sessions that are waiting, from the oldest wait to the newest, with what they asked for, how long ago and an **Open** button; the ones that do not fit go to the [Board](/docs/board), in an item such as **+2 on the Board**. Under **Notices** are the sessions that finished or ran into an error, with **Ok** to remove one and **Clear** to remove them all.
 
-At the top of the balloon are **Open the Board**, the bell and **Hide mascot**, which turns off the mascot outside the app. The bell turns on **Do not disturb**: the mascot stops rising and speaking, but the count goes on. **Notify me again**, on the same bell, undoes it.
+At the top of the balloon are **Open the Board**, the bell, the cup of [**Keep the screen on**](#keep-the-screen-on) and **Hide mascot**, which turns off the mascot outside the app. The bell turns on **Do not disturb**: the mascot stops rising and speaking, but the count goes on. **Notify me again**, on the same bell, undoes it.
+
+## Keep the screen on
+
+While the mascot is outside the app, the screen doesn't turn off or lock on its own, and the computer doesn't sleep when idle, so you can follow your sessions from across the room. Your power settings don't change: putting the mascot away, turning the option off or quitting Persisty sets everything back to normal right away.
+
+It comes on. Turn it off with the cup at the top of the balloon (**Let the screen sleep**) or in **Settings › Appearance › Keep the screen on**, which is only available with the mascot outside the app. Since the screen doesn't lock on its own, put the mascot away or lock the screen before you step away.
+
+On Linux, the request goes to GNOME, KDE and desktops with a power manager, such as XFCE. On KDE, the computer not sleeping hasn't been checked on a real machine yet.
 
 ## Plan and limits
 

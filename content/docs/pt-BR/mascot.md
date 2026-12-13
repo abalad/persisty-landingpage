@@ -31,7 +31,15 @@ Quando uma sessão pede você e o Persisty não está em foco, o mascote sobe, m
 
 Um clique no mascote abre um balão. Em **Precisa de você** ficam as sessões que esperam, da espera mais antiga para a mais nova, com o que pediram, há quanto tempo e o botão **Abrir**; as que não cabem vão para o [Quadro](/docs/board), num item como **+2 no Quadro**. Em **Avisos** ficam as sessões que terminaram ou deram erro, com **Ok** para tirar uma e **Limpar** para tirar todas.
 
-No topo do balão estão **Abrir o Quadro**, o sino e **Esconder mascote**, que desliga o mascote fora do app. O sino liga o **Não perturbe**: o mascote para de subir e de falar, mas a contagem continua. **Voltar a avisar**, no mesmo sino, desfaz.
+No topo do balão estão **Abrir o Quadro**, o sino, a xícara de [**Manter a tela acesa**](#manter-a-tela-acesa) e **Esconder mascote**, que desliga o mascote fora do app. O sino liga o **Não perturbe**: o mascote para de subir e de falar, mas a contagem continua. **Voltar a avisar**, no mesmo sino, desfaz.
+
+## Manter a tela acesa
+
+Enquanto o mascote estiver fora do app, a tela não apaga nem bloqueia sozinha, e o computador não dorme por inatividade. Assim você acompanha as sessões de longe. As configurações de energia do computador não mudam: recolher o mascote, desligar a opção ou fechar o Persisty devolve tudo ao normal na hora.
+
+Vem ligado. Desligue pela xícara no topo do balão (**Deixar a tela apagar**) ou em **Configurações › Aparência › Manter a tela acesa**, que só fica disponível com o mascote fora do app. Como a tela não bloqueia sozinha, recolha o mascote ou bloqueie a tela antes de sair de perto.
+
+No Linux, o pedido vai ao GNOME, ao KDE e aos ambientes com gerenciador de energia, como o XFCE. No KDE, o computador sem suspender ainda não foi conferido numa máquina real.
 
 ## Plano e limites
 

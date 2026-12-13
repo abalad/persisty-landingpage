@@ -29,7 +29,7 @@ A fila só envia com o Persisty aberto e com o agente esperando o próximo pedid
 
 Se o cabeçalho da sessão diz "Sem quota", a fila está esperando a conta renovar. Se diz "O último turno falhou", ela espera até um turno terminar bem. Nos dois casos, **Soltar a fila agora**, no topo da fila, deixa os pedidos andarem; veja [Quando a quota acaba](/docs/ai-accounts#quando-a-quota-acaba).
 
-Os pedidos saem pela ordem, e os de baixo mostram "esperando o nº 1". Se o nº 1 foi marcado para **A partir de um horário** ou **Quando a janela de 5 h renovar**, a fila toda espera essa hora. Ela também espera enquanto você edita um pedido ("Editando o nº 2: a fila espera"; depois de 15 minutos sem mexer, volta a andar) e enquanto uma troca de conta aguarda (o rodapé diz **troca ao terminar a resposta**). Numa sessão de projeto fixado numa conta, nada sai enquanto a sessão roda em outra conta, e **Soltar a fila agora** não muda isso. Confira também se a fila não está pausada. Mais em [Quando cada pedido sai](/docs/queue#quando-cada-pedido-sai).
+Os pedidos saem pela ordem, e os de baixo mostram "esperando o nº 1". Se o nº 1 foi marcado para **A partir de um horário** ou **Quando a janela de 5 h renovar**, a fila toda espera essa hora. Ela também espera enquanto você edita um pedido ("Editando o nº 2: a fila espera"; depois de 15 minutos sem mexer, volta a andar) e enquanto uma troca de conta aguarda (o rodapé diz **troca ao terminar a resposta** ou **troca quando o trabalho em segundo plano terminar**). Numa sessão de projeto fixado numa conta, nada sai enquanto a sessão roda em outra conta, e **Soltar a fila agora** não muda isso. Confira também se a fila não está pausada. Mais em [Quando cada pedido sai](/docs/queue#quando-cada-pedido-sai).
 
 ## Windows e Linux
 
@@ -43,13 +43,13 @@ No Windows, com a tela em escala de 125% ou 150%, o terminal das sessões podia 
 
 [**Adicionar workspace**](/docs/projects-and-workspaces#adicionar-workspace) aceita a pasta escolhida no Windows, como `C:\...`, e uma [**Nova sessão**](/docs/sessions#nova-sessão) num workspace do Windows abre normalmente desde a 0.9.1.
 
-Ainda estão sendo conferidos em uso: no Windows e no Linux, colar arquivos de e para o sistema e o **Desfazer** da [exclusão](/docs/files#excluir); no Windows, o **Desfazer** da Lixeira e os avisos de arquivo em uso. O [mascote fora do app](/docs/mascot#fora-do-app) anda sobre as janelas no macOS e no Windows, e no Linux fica onde você o deixar.
+Ainda estão sendo conferidos em uso: no Windows e no Linux, colar arquivos de e para o sistema e o **Desfazer** da [exclusão](/docs/files#excluir); no Windows, o **Desfazer** da Lixeira e os avisos de arquivo em uso. O [mascote fora do app](/docs/mascot#fora-do-app) anda sobre as janelas no macOS e no Windows, e no Linux fica onde você o deixar. No Linux com KDE, o computador sem suspender com a [tela acesa](/docs/mascot#manter-a-tela-acesa) também ainda está sendo conferido.
 
 No Windows, o que se copia no terminal chega à área de transferência desde a 0.17.0, e isso ainda está sendo conferido numa máquina real. Para copiar, use <kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>C</kbd>; veja [Copiar do terminal](/docs/sessions#copiar-do-terminal).
 
 ## O que o Persisty ainda não faz
 
-- Trocar a conta de uma sessão no meio de um turno. A troca, pelo rodízio ou à mão pelo rodapé, espera a resposta terminar e também o que ela deixou rodando em segundo plano, como subagentes e comandos; veja [Trocar a conta de uma sessão](/docs/ai-accounts#trocar-a-conta-de-uma-sessão).
+- Trocar a conta de uma sessão no meio de um turno. A troca, pelo rodízio ou à mão pelo rodapé, espera a resposta terminar e também o que ela deixou rodando em segundo plano, como subagentes e comandos, a menos que você escolha a mesma conta de novo; veja [Trocar a conta de uma sessão](/docs/ai-accounts#trocar-a-conta-de-uma-sessão).
 - Integrações com ferramentas de analytics.
 - Divisão do terminal em painéis lado a lado.
 - No editor, mover código para um arquivo que você escolhe, e renomear o arquivo de um módulo do Rust pelo nome do `mod` no código; veja [Usos, renomear e refatorar](/docs/usages-and-refactoring#plano-e-limites).

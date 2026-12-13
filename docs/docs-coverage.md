@@ -427,6 +427,37 @@ Lista final: 37 páginas em seis grupos. Parte da lista da spec; o inventário a
 | Corrigido: ler a área de transferência continua proibido | privacy-and-network#privacidade | coberto |
 | Corrigido: no Windows e no Linux, Control + Shift + C copia a seleção do terminal, e Shift + arrastar seleciona quando o programa captura o mouse | sessions#copiar-do-terminal | coberto |
 
+## 0.18.0
+
+| Item | Página | Situação |
+|---|---|---|
+| A tela acesa com o mascote fora do app: não apaga nem bloqueia sozinha, e o computador não dorme por inatividade | mascot#manter-a-tela-acesa | coberto |
+| As configurações de energia não mudam: recolher o mascote ou desligar a opção devolve tudo ao normal | mascot#manter-a-tela-acesa | coberto |
+| Liga e desliga pela xícara no balão ou em Configurações › Aparência › Manter a tela acesa | mascot#manter-a-tela-acesa | coberto |
+| Vem ligado, e antes de sair de perto é preciso recolher o mascote ou bloquear a tela | mascot#manter-a-tela-acesa | coberto |
+
+## 0.18.1
+
+| Item | Página | Situação |
+|---|---|---|
+| Corrigido: no Linux com KDE e outros ambientes com gerenciador de energia, o computador também não suspende | mascot#manter-a-tela-acesa | coberto |
+| O KDE ainda não foi conferido numa máquina real | troubleshooting#windows-e-linux | coberto |
+
+## 0.19.0
+
+| Item | Página | Situação |
+|---|---|---|
+| O X no cartão do workspace, com o mouse em cima | projects-and-workspaces#remover-um-workspace | coberto |
+| O menu de botão direito no cartão: Abrir em, Mostrar no Finder e Remover do projeto | projects-and-workspaces#remover-um-workspace | coberto |
+| Corrigido: remover um workspace fecha as sessões abertas nele, e o que roda nelas para | projects-and-workspaces#remover-um-workspace | coberto |
+| Corrigido: a confirmação diz quantas sessões vão fechar, e os arquivos e os worktrees ficam no disco | projects-and-workspaces#remover-um-workspace | coberto |
+| Corrigido: se uma sessão não fecha, o workspace fica no projeto, com o motivo na tela | projects-and-workspaces#remover-um-workspace | coberto |
+| Corrigido: a troca de conta pelo rodapé não fica presa pelo que a resposta deixou rodando em segundo plano | ai-accounts#trocar-a-conta-de-uma-sessão | coberto |
+| Corrigido: o rodapé diz troca quando o trabalho em segundo plano terminar, e a fila espera | troubleshooting#a-fila-não-enviou-o-pedido | coberto |
+| Corrigido: escolher a mesma conta de novo troca na hora e encerra o que rodava | ai-accounts#trocar-a-conta-de-uma-sessão | coberto |
+| Corrigido: o trabalho em segundo plano deixa de segurar a troca depois de 10 minutos (comandos e monitores) ou 2 horas (subagentes) sem sinal de vida | ai-accounts#trocar-a-conta-de-uma-sessão | coberto |
+| Corrigido: o Claude Code que trabalhava num worktree dele volta na pasta onde a conversa está guardada, ao restaurar, trocar de conta ou no rodízio | sessions-and-recovery#reiniciar-ou-travar-o-computador | coberto |
+
 ## Configurações
 
 As abas, na ordem do app: Interface (Aparência, Workspace, Notificações), Código (Editor, Terminal, Arquivos), Agentes (Agentes, Contas de IA, Voz), Conexões (Integrações, Servidores MCP, Uso de IA, Privacidade e rede), Persisty (Atalhos, Conta, Sobre). A aba Conta só aparece com a sessão iniciada.
@@ -438,6 +469,7 @@ As abas, na ordem do app: Interface (Aparência, Workspace, Notificações), Có
 | Aparência › Mascote no terminal | mascot#no-terminal | coberto |
 | Aparência › Mascote fora do app | mascot#fora-do-app | coberto |
 | Aparência › O mascote anda sobre as janelas | mascot#fora-do-app | coberto |
+| Aparência › Manter a tela acesa | mascot#manter-a-tela-acesa | coberto |
 | Workspace › Salvar automaticamente | editor#salvar-automaticamente | coberto |
 | Workspace › IDE padrão | files#abrir-em | coberto |
 | Workspace › Pasta dos worktrees | worktrees#onde-ficam | coberto |

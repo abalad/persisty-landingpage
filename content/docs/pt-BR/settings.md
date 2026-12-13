@@ -18,6 +18,7 @@ Tema, idioma e o mascote.
 | [**Mascote no terminal**](/docs/mascot#no-terminal) | ligado. Com o mascote fora do app, o do terminal some |
 | [**Mascote fora do app**](/docs/mascot#fora-do-app) | desligado |
 | [**O mascote anda sobre as janelas**](/docs/mascot#fora-do-app) | ligado. Vale com o mascote fora do app |
+| [**Manter a tela acesa**](/docs/mascot#manter-a-tela-acesa) | ligado. Vale com o mascote fora do app: a tela não apaga nem bloqueia sozinha, e o computador não dorme por inatividade |
 
 ## Workspace
 

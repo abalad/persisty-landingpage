@@ -29,7 +29,7 @@ La cola solo envía con Persisty abierto y con el agente esperando el próximo p
 
 Si el encabezado de la sesión dice "Sin cuota", la cola está esperando a que la cuenta se renueve. Si dice "El último turno falló" (*The last turn failed*), espera hasta que un turno termine bien. En los dos casos, **Soltar la cola ahora**, arriba de la cola, deja pasar los pedidos; mira [Cuando la cuota se acaba](/docs/ai-accounts#cuando-la-cuota-se-acaba).
 
-Los pedidos salen en orden, y los de abajo muestran "esperando el n.º 1" (*waiting for no. 1*). Si el n.º 1 está marcado para **A partir de una hora** (*From a chosen time*) o **Cuando la ventana de 5 h se renueve** (*When the 5-hour window renews*), toda la cola espera esa hora. También espera mientras editas un pedido ("Editando el n.º 2: la cola espera"; tras 15 minutos sin tocarlo, vuelve a avanzar) y mientras un cambio de cuenta está pendiente (el pie de la sesión dice **cambia al terminar la respuesta**, *switches when the answer ends*). En una sesión de un proyecto fijado a una cuenta, nada sale mientras la sesión corre en otra cuenta, y **Soltar la cola ahora** no cambia eso. Revisa también que la cola no esté pausada. Más en [Cuándo sale cada pedido](/docs/queue#cuándo-sale-cada-pedido).
+Los pedidos salen en orden, y los de abajo muestran "esperando el n.º 1" (*waiting for no. 1*). Si el n.º 1 está marcado para **A partir de una hora** (*From a chosen time*) o **Cuando la ventana de 5 h se renueve** (*When the 5-hour window renews*), toda la cola espera esa hora. También espera mientras editas un pedido ("Editando el n.º 2: la cola espera"; tras 15 minutos sin tocarlo, vuelve a avanzar) y mientras un cambio de cuenta está pendiente (el pie de la sesión dice **cambia al terminar la respuesta**, *switches when the answer ends*, o **cambia cuando termine el trabajo en segundo plano**, *switches when the background work ends*). En una sesión de un proyecto fijado a una cuenta, nada sale mientras la sesión corre en otra cuenta, y **Soltar la cola ahora** no cambia eso. Revisa también que la cola no esté pausada. Más en [Cuándo sale cada pedido](/docs/queue#cuándo-sale-cada-pedido).
 
 ## Windows y Linux
 
@@ -43,13 +43,13 @@ En Windows, con la pantalla escalada al 125% o al 150%, la terminal de las sesio
 
 [**Agregar workspace**](/docs/projects-and-workspaces#agregar-workspace) (*Add workspace*) acepta la carpeta elegida en Windows, como `C:\...`, y una [**Nueva sesión**](/docs/sessions#nueva-sesión) (*New session*) en un workspace de Windows se abre con normalidad desde la 0.9.1.
 
-Todavía se están revisando en uso real: en Windows y Linux, pegar archivos desde y hacia el sistema y el **Deshacer** (*Undo*) de la [eliminación](/docs/files#eliminar); en Windows, el **Deshacer** de la Papelera de reciclaje y los avisos de archivo en uso. La [mascota fuera de la app](/docs/mascot#fuera-de-la-app) camina sobre las ventanas en macOS y Windows, y en Linux se queda donde la dejes.
+Todavía se están revisando en uso real: en Windows y Linux, pegar archivos desde y hacia el sistema y el **Deshacer** (*Undo*) de la [eliminación](/docs/files#eliminar); en Windows, el **Deshacer** de la Papelera de reciclaje y los avisos de archivo en uso. La [mascota fuera de la app](/docs/mascot#fuera-de-la-app) camina sobre las ventanas en macOS y Windows, y en Linux se queda donde la dejes. En Linux con KDE, que la computadora no se suspenda con la [pantalla encendida](/docs/mascot#mantener-la-pantalla-encendida) también se está revisando.
 
 En Windows, lo que copias en la terminal llega al portapapeles desde la 0.17.0, y eso todavía se está verificando en una máquina real. Para copiar, usa <kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>C</kbd>; mira [Copiar desde la terminal](/docs/sessions#copiar-desde-la-terminal).
 
 ## Lo que Persisty todavía no hace
 
-- Cambiar la cuenta de una sesión en medio de un turno. El cambio, por la rotación o a mano desde el pie de la sesión, espera a que termine la respuesta y también lo que ella dejó corriendo en segundo plano, como subagentes y comandos; mira [Cambiar la cuenta de una sesión](/docs/ai-accounts#cambiar-la-cuenta-de-una-sesión).
+- Cambiar la cuenta de una sesión en medio de un turno. El cambio, por la rotación o a mano desde el pie de la sesión, espera a que termine la respuesta y también lo que ella dejó corriendo en segundo plano, como subagentes y comandos, salvo que elijas la misma cuenta de nuevo; mira [Cambiar la cuenta de una sesión](/docs/ai-accounts#cambiar-la-cuenta-de-una-sesión).
 - Integraciones con herramientas de analítica.
 - Dividir la terminal en paneles lado a lado.
 - En el editor, mover código a un archivo que tú eliges, y renombrar el archivo de un módulo de Rust desde el nombre del `mod` en el código; mira [Usos, renombrar y refactorizar](/docs/usages-and-refactoring#plan-y-límites).
