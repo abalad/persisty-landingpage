@@ -12,6 +12,7 @@
     "downloadFree": "Descargar gratis",
     "index": {
       "free": {
+        "remote": "Celular",
         "recovery": "Recuperación",
         "projects": "Proyectos",
         "mascot": "Mascota",
@@ -184,7 +185,7 @@
     },
     "privacy": {
       "title": "Metadatos, nunca código",
-      "body": "Hoy, el servidor de Persisty recibe solo lo que la licencia y el equipo necesitan: cuenta, plan, asientos y computadoras. El código, la salida de la terminal y los pedidos nunca salen de la máquina de cada persona, hoy y en todo lo que Team sume.",
+      "body": "Hoy, el servidor de Persisty recibe solo lo que la licencia, el equipo y Persisty Remote necesitan: cuenta, plan, asientos, computadoras y celulares. El código, la salida de la terminal y los pedidos nunca salen de la máquina de cada persona, salvo cifrados de extremo a extremo hacia su propio celular, hoy y en todo lo que Team sume.",
       "link": "Seguridad y privacidad"
     },
     "faq": {

@@ -511,5 +511,28 @@
       "Poca luz · maceta de 17 cm",
       "Sombra húmeda · maceta de 15 cm"
     ]
+  },
+  "phone": {
+    "label": "Persisty Remote en el celular, en la pantalla En vivo: la sesión checkout, del proyecto Rota, pide ejecutar pnpm test, con Denegar y Permitir; la sesión api espera una respuesta, con Descartar y Responder; abajo, dos sesiones trabajando y tres que terminaron hoy.",
+    "computer": "MacBook Pro",
+    "title": "En vivo",
+    "filter": "Todos los proyectos",
+    "needsYou": "Te necesita",
+    "ask": "¿Puedo ejecutar <cmd>pnpm test</cmd>?",
+    "context": "checkout · Rota · hace 2 min",
+    "deny": "Denegar",
+    "allow": "Permitir",
+    "reply": "¿Qué código postal uso en la prueba del envío?",
+    "replyContext": "api · Rota",
+    "dismiss": "Descartar",
+    "answer": "Responder",
+    "tileStatus": "trabajando · {minutes} min",
+    "done": "3 terminaron hoy",
+    "tabs": {
+      "live": "En vivo",
+      "sessions": "Sesiones",
+      "accounts": "Cuentas",
+      "profile": "Perfil"
+    }
   }
 }

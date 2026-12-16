@@ -8,6 +8,7 @@ import { Companies } from "@/components/home/Companies";
 import { FaqSection } from "@/components/home/FaqSection";
 import { Feature } from "@/components/home/Feature";
 import { Hero } from "@/components/home/Hero";
+import { Remote } from "@/components/home/Remote";
 import { Studio } from "@/components/home/Studio";
 import { AccountsMock } from "@/components/mockups/AccountsMock";
 import { CrashDemo } from "@/components/mockups/CrashDemo";
@@ -46,6 +47,7 @@ function HomeContent() {
     <>
       <Hero />
       <AgentsStrip />
+      <Remote />
       <Studio />
       <div id="product" />
       <Feature id="recovery" title={t("recovery.title")} body={t("recovery.body")} link={{ href: "/docs/sessions-and-recovery", label: t("recovery.link") }}>

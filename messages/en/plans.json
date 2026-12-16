@@ -12,6 +12,7 @@
     "downloadFree": "Download for free",
     "index": {
       "free": {
+        "remote": "Phone",
         "recovery": "Recovery",
         "projects": "Projects",
         "mascot": "Mascot",
@@ -184,7 +185,7 @@
     },
     "privacy": {
       "title": "Metadata, never code",
-      "body": "Today, Persisty's server gets only what the license and the team need: account, plan, seats and computers. Code, terminal output and requests never leave each person's machine, today and in everything Team gains.",
+      "body": "Today, Persisty's server gets only what the license, the team and Persisty Remote need: account, plan, seats, computers and phones. Code, terminal output and requests never leave each person's machine, except encrypted end to end to their own phone, today and in everything Team gains.",
       "link": "Security and privacy"
     },
     "faq": {

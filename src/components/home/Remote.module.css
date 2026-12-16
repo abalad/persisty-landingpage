@@ -1,0 +1,109 @@
+.section {
+  padding-block: var(--section-y) 0;
+}
+
+.split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 48px 64px;
+  align-items: center;
+}
+
+.copy {
+  display: grid;
+  justify-items: start;
+}
+
+.title {
+  max-width: 16ch;
+  font-size: var(--display-2);
+  font-weight: 340;
+  font-variation-settings: "wdth" 104;
+  line-height: 1.08;
+  letter-spacing: -0.022em;
+  text-wrap: balance;
+}
+
+.body {
+  max-width: 46ch;
+  margin-top: 24px;
+  color: var(--site-muted);
+  font-size: var(--lead);
+  line-height: 1.55;
+}
+
+.points {
+  width: 100%;
+  max-width: 480px;
+  margin-top: 32px;
+  padding: 0;
+  border-top: 1px solid var(--site-hairline);
+  list-style: none;
+}
+
+.points li {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--site-hairline);
+  color: var(--site-body);
+}
+
+.points svg {
+  flex: none;
+  width: 18px;
+  height: 18px;
+  color: var(--color-accent);
+}
+
+.stores {
+  margin-top: 32px;
+}
+
+.fine {
+  max-width: 46ch;
+  margin-top: 16px;
+  color: var(--site-muted);
+  font-size: var(--tiny);
+  line-height: 1.6;
+}
+
+.link {
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+  margin-top: 20px;
+  color: var(--color-accent);
+  font-weight: 500;
+}
+
+.link svg {
+  width: 16px;
+  height: 16px;
+  transition: transform var(--duration-normal) var(--ease-out);
+}
+
+.link:hover svg {
+  transform: translateX(3px);
+}
+
+/* The phone stands on the desk: centred in its column, no wider than a real one looks next to the text. */
+.stage {
+  display: grid;
+  justify-items: center;
+}
+
+.stage > * {
+  width: min(100%, 340px);
+}
+
+@media (max-width: 860px) {
+  .split {
+    grid-template-columns: 1fr;
+  }
+
+  .stage > * {
+    width: min(100%, 320px);
+  }
+}

@@ -1,0 +1,35 @@
+.badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+}
+
+.badge {
+  display: inline-flex;
+  border-radius: 9px;
+  transition:
+    transform var(--duration-normal) var(--ease-out),
+    opacity var(--duration-normal) var(--ease-out);
+}
+
+.badge:hover {
+  transform: translateY(-1px);
+}
+
+.badge img {
+  display: block;
+  height: 46px;
+  width: auto;
+}
+
+.soon {
+  display: inline-flex;
+  align-items: center;
+  height: 46px;
+  padding: 0 18px;
+  border: 1px dashed var(--pill-secondary-border);
+  border-radius: 9px;
+  color: var(--site-muted);
+  font-size: var(--small);
+}

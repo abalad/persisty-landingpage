@@ -71,5 +71,22 @@
     "sha": "SHA-256",
     "empty": "Nenhuma versão publicada ainda.",
     "emptyLink": "Ver a página de download"
+  },
+  "stores": {
+    "appStore": "Baixar na App Store",
+    "appStoreLink": "Persisty Remote na App Store",
+    "googlePlay": "Disponível no Google Play",
+    "googlePlayLink": "Persisty Remote no Google Play",
+    "googlePlaySoon": "Google Play: em breve"
+  },
+  "pair": {
+    "title": "Este código é para o Persisty Remote",
+    "body": "Ele conecta o app Persisty Remote, no celular, ao Persisty do seu computador. Com o app instalado, a câmera do celular abre o app direto na conexão.",
+    "steps": [
+      "Instale o Persisty Remote no celular.",
+      "Leia de novo o código na tela do computador, com a câmera do celular ou pelo app, em Escanear o QR do computador."
+    ],
+    "fine": "Grátis em todos os planos, com uma conta do Persisty. O Persisty precisa estar aberto no computador.",
+    "link": "Como conectar o celular"
   }
 }

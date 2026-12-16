@@ -68,6 +68,18 @@
       }
     ]
   },
+  "remote": {
+    "title": "Seus agentes pedem. Você responde do celular.",
+    "body": "O Persisty Remote leva para o celular as sessões do Persisty que rodam no seu computador. Quando um agente para e pede permissão ou faz uma pergunta, você responde dali, e a sessão continua.",
+    "points": [
+      "Permitir ou negar, vendo o comando inteiro",
+      "Responder às perguntas, inclusive as de várias etapas",
+      "Acompanhar cada sessão ao vivo e mandar um pedido novo",
+      "Receber um aviso quando uma sessão pede você, termina ou falha"
+    ],
+    "fine": "Grátis em todos os planos, com uma conta do Persisty. O Persisty precisa estar aberto no computador.",
+    "link": "Como conectar o celular"
+  },
   "studio": {
     "title": "Cada agente no seu lugar",
     "body": "Projetos, pastas e sessões num app só, com o que cada agente está fazendo à vista.",
@@ -145,7 +157,7 @@
   },
   "privacy": {
     "title": "Seu código não sai da sua máquina",
-    "body": "Funciona sem conta e sem internet. Código, saída do terminal e prompts nunca saem, e cada chamada para fora aparece em Configurações › Privacidade e rede.",
+    "body": "Funciona sem conta e sem internet. Código, saída do terminal e prompts nunca saem, a não ser cifrados de ponta a ponta para um celular que você conectar ao Persisty Remote. Cada chamada para fora aparece em Configurações › Privacidade e rede.",
     "link": "Segurança e privacidade"
   },
   "companies": {
