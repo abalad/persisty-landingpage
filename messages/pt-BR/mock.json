@@ -511,5 +511,28 @@
       "Pouca luz · vaso 17 cm",
       "Sombra úmida · vaso 15 cm"
     ]
+  },
+  "phone": {
+    "label": "O Persisty Remote no celular, na tela Ao vivo: a sessão checkout, do projeto Rota, pede para rodar pnpm test, com Negar e Permitir; a sessão api espera uma resposta, com Dispensar e Responder; embaixo, duas sessões trabalhando e três que terminaram hoje.",
+    "computer": "MacBook Pro",
+    "title": "Ao vivo",
+    "filter": "Todos os projetos",
+    "needsYou": "Precisa de você",
+    "ask": "Pode rodar <cmd>pnpm test</cmd>?",
+    "context": "checkout · Rota · há 2 min",
+    "deny": "Negar",
+    "allow": "Permitir",
+    "reply": "Qual CEP uso no teste do frete?",
+    "replyContext": "api · Rota",
+    "dismiss": "Dispensar",
+    "answer": "Responder",
+    "tileStatus": "trabalhando · {minutes} min",
+    "done": "3 terminaram hoje",
+    "tabs": {
+      "live": "Ao vivo",
+      "sessions": "Sessões",
+      "accounts": "Contas",
+      "profile": "Perfil"
+    }
   }
 }

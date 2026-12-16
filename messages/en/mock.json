@@ -511,5 +511,28 @@
       "Low light · 17 cm pot",
       "Damp shade · 15 cm pot"
     ]
+  },
+  "phone": {
+    "label": "Persisty Remote on a phone, on the Live screen: the checkout session, in the Rota project, asks to run pnpm test, with Deny and Allow; the api session is waiting for a reply, with Dismiss and Reply; below, two sessions working and three that finished today.",
+    "computer": "MacBook Pro",
+    "title": "Live",
+    "filter": "All projects",
+    "needsYou": "Needs you",
+    "ask": "Can I run <cmd>pnpm test</cmd>?",
+    "context": "checkout · Rota · 2 min ago",
+    "deny": "Deny",
+    "allow": "Allow",
+    "reply": "Which postcode should I use in the shipping test?",
+    "replyContext": "api · Rota",
+    "dismiss": "Dismiss",
+    "answer": "Reply",
+    "tileStatus": "working · {minutes} min",
+    "done": "3 finished today",
+    "tabs": {
+      "live": "Live",
+      "sessions": "Sessions",
+      "accounts": "Accounts",
+      "profile": "Profile"
+    }
   }
 }

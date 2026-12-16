@@ -1,6 +1,6 @@
 - [Publishing the site](publishing-the-site.md) — merge to main and push directly on the user's OK, abalad token inline, verify with vercel inspect
 - [Local toolchain](local-toolchain.md) — pnpm shim broken; node_modules/.bin with nvm node v24; installs via node …/pnpm/12.3.4/…/bin/pnpm.mjs; typegen after route changes
-- [Remote phone app plan](remote-phone-app-plan.md) — still Planned (internal beta: iPhone dev build, Android APK; answers questions from the phone since 2026-11-09); account deletion live at /account/delete since 2026-11-23; .well-known files and the privacy section for the store review on feat/remote-store-review (2026-12-02); phones in /account/devices and /r/pair at launch; new migrations after 20261104090000
+- [Remote phone app](remote-phone-app-plan.md) — LAUNCHED with 0.20.0 (2026-12-16), free on every plan, App Store and Google Play links in src/lib/stores.ts; /r/pair done, phones in /account/devices not yet; new migrations after 20261104090000
 - [Short, direct flow copy](short-direct-flow-copy.md) — dialogs/flows: few words, no inner scroll, no empty areas, mascot speaks in a bubble
 - [Footer account switch](footer-account-switch-pending.md) — released in 0.10.0 (Pro); on /pro and in the docs since 2026-11-11
 - [Session tool bar](session-toolbar-pending.md) — released in 0.10.0; docs and every session mockup show it (main 2f5363b)
@@ -23,3 +23,4 @@
 - [Release 0.16.0](release-0-16-0.md) — app v0.16.0 published 2026-11-26; site the same day with changelog, downloads, docs (paste history, scratch, Gist, Azure DevOps, Sign in again) and the Markdown video re-recorded
 - [Release 0.17.0](release-0-17-0.md) — app v0.17.0 published 2026-12-02 UTC; site with changelog, downloads and docs (the + menu, skip permissions, Resume conversation, terminal copy); phone notifications left out
 - [Releases 0.18.0 to 0.19.1](release-0-19-0.md) — 2026-12-13, written and pushed by the app session (main 5fef6ec): screen kept on, workspace removal from its card, switch not stuck on background work, idle sessions not shown as Working; copy review by the site session on branch copy/0.18-0.19-review
+- [Release 0.20.0](release-0-20-0.md) — 2026-12-16: Persisty Remote on the home, /free, /docs/remote and /r/pair; amber fix; PATH fix; the "never leaves" promise now names the phone

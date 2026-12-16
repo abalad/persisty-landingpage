@@ -118,4 +118,25 @@ describe("site copy", () => {
       expect(terms, `${locale} terms`).not.toMatch(/suporte@persisty\.app[^\n]*(reembols|refund)|(reembols|refund)[^\n]*suporte@persisty\.app/i);
     }
   });
+
+  it("Persisty Remote says the computer needs Persisty open, in every language, and is free on every plan", async () => {
+    const open = { "pt-BR": /precisa estar aberto no computador/, en: /needs to be open on (the|your) computer/, es: /necesita estar abierto en la computadora/ } as const;
+    const free = { "pt-BR": /Grátis em todos os planos/, en: /Free on every plan/, es: /Gratis en todos los planes/ } as const;
+    for (const locale of routing.locales) {
+      const m = (await loadMessages(locale)) as { home: { remote: { fine: string } }; download: { pair: { fine: string } } };
+      for (const text of [m.home.remote.fine, m.download.pair.fine]) {
+        expect(text, locale).toMatch(open[locale]);
+        expect(text, locale).toMatch(free[locale]);
+      }
+      const page = readFileSync(`content/docs/${locale}/remote.md`, "utf8");
+      expect(page, `${locale} docs`).toMatch(open[locale]);
+      // Planned ≠ available: the phone never runs a paid feature on the site's word.
+      expect(page, `${locale} docs`).not.toMatch(/\bPro\b/);
+    }
+  });
+
+  it("the pairing page never reads the part of the QR after #", () => {
+    const page = readFileSync("src/app/[locale]/r/pair/page.tsx", "utf8");
+    expect(page).not.toMatch(/location\.hash|useHash|"use client"/);
+  });
 });

@@ -19,6 +19,12 @@ Os terminais do Persisty põem na frente do `PATH` um `claude` do próprio app, 
 
 Se ainda assim nada mudar, o `claude` que você digitou não passou pelo do Persisty. Isso acontece com um alias ou uma função com esse nome na configuração do seu shell, com o caminho completo do programa, ou com um shell que não é zsh nem bash e muda a ordem do `PATH` ao abrir. `type claude` mostra qual está valendo. Só o Claude Code é adotado assim; por padrão, um `codex` digitado à mão deixa a sessão como terminal.
 
+## Um plugin do Claude Code diz `node: command not found`
+
+Desde a 0.20.0, as sessões de agente abertas pelo Persisty encontram os programas do seu terminal, como o `node` instalado pelo nvm. No Mac e no Linux, o Persisty lê o `PATH` do seu shell uma vez, ao abrir. Antes, plugins do Claude Code que rodam `node` ao iniciar ou compactar a conversa mostravam `node: command not found`.
+
+Numa sessão que já estava aberta, reinicie ou retome a sessão. Se você instalou o programa depois de abrir o Persisty, feche e abra o app. No Windows, nada mudou.
+
 ## A quota aparece como indisponível
 
 O Persisty lê a [quota](/docs/usage-and-quota) com a credencial que o Claude Code guarda. Se ela venceu, as barras usam os números da própria sessão até o Claude Code renová-la. Em **Configurações › Contas de IA**, a linha da conta diz o motivo, como **Acesso vencido** ou **Sem rede**, e **Entrar de novo** refaz o login daquela conta; veja [Entrar de novo](/docs/ai-accounts#entrar-de-novo). No Mac, as contas conectadas pelo Persisty precisam do item que o Claude Code cria no Keychain ao concluir o login; veja [Contas conectadas](/docs/ai-accounts#contas-conectadas).

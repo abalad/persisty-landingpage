@@ -87,7 +87,7 @@ describe("plan catalog", () => {
     const anchors = (id: ShownPlanId) => planById(id).features.filter((f) => f.status === "available").map((f) => f.anchor);
     expect(anchors("pro")).toEqual(["accounts", "queue", "restore-points", "verify", "worktree", "license"]);
     expect(anchors("team")).toEqual(["billing"]);
-    expect(new Set(anchors("free"))).toEqual(new Set(["recovery", "projects", "states", "editor", "git", "usage", "notifications", "mascot", "voice", "issues", "agents", "privacy", "offline"]));
+    expect(new Set(anchors("free"))).toEqual(new Set(["recovery", "projects", "states", "editor", "git", "usage", "notifications", "mascot", "voice", "issues", "agents", "privacy", "offline", "remote"]));
   });
 
   it("gives every available feature an anchor and no planned one", () => {
@@ -100,7 +100,7 @@ describe("plan catalog", () => {
     const queue = planById("pro").features.find((f) => f.id === "requestQueue")!;
     expect(featureHref("pro", queue)).toBe("/pro#queue");
     const remote = planById("free").features.find((f) => f.id === "remote")!;
-    expect(featureHref("free", remote)).toBe("/free#roadmap");
+    expect(featureHref("free", remote)).toBe("/free#remote");
     // the Remote is in every plan, Free included: never sold with Pro (App Store 3.1.1)
     expect(findFeature("remote")?.plan).toBe("free");
     expect(findFeature("teamBilling")?.plan).toBe("team");
@@ -112,7 +112,7 @@ describe("plan catalog", () => {
     expect(ids.some((id) => /runner/i.test(id))).toBe(false);
     expect(planById("team").features.filter((f) => f.id !== "teamBilling").every((f) => f.status === "planned")).toBe(true);
     expect(planById("pro").features.filter((f) => f.status === "planned").map((f) => f.id)).toEqual(["autopilot", "nightShift", "sessionXray"]);
-    expect(planById("free").features.filter((f) => f.status === "planned").map((f) => f.id)).toEqual(["issueToSession", "bestOfN", "crossReview", "remote"]);
+    expect(planById("free").features.filter((f) => f.status === "planned").map((f) => f.id)).toEqual(["issueToSession", "bestOfN", "crossReview"]);
   });
 
   it("puts at most six of a plan's own features in the menu, available first", () => {

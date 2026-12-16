@@ -3,6 +3,7 @@ import { useTranslations } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { use, type ReactNode } from "react";
 import { FaqSection } from "@/components/home/FaqSection";
+import { Remote } from "@/components/home/Remote";
 import { CrashDemo } from "@/components/mockups/CrashDemo";
 import { NetworkMock } from "@/components/mockups/NetworkMock";
 import { Window } from "@/components/mockups/parts";
@@ -61,7 +62,8 @@ export default function FreePage({ params }: PageProps<"/[locale]/free">) {
 
   return (
     <>
-      <PlanHero plan="free" index={[...SECTIONS]} />
+      <PlanHero plan="free" index={[{ anchor: "remote", icon: "remote" }, ...SECTIONS]} />
+      <Remote />
       {SECTIONS.map((s) => (
         <PlanSection key={s.anchor} id={s.anchor} plan="free" title={h(`${s.anchor}.title`)} body={h(`${s.anchor}.body`)} link={{ href: s.anchor === "mascot" ? `${s.docs}#${h("mascot.anchor")}` : s.docs, label: s.anchor === "states" ? h("states.boardLink") : h(`${s.anchor}.link`) }} narrow={s.anchor === "privacy" || s.anchor === "mascot"}>
           {windows[s.anchor]}

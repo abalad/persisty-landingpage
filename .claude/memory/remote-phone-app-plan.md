@@ -1,12 +1,14 @@
 ---
 name: remote-phone-app-plan
-description: "Planned (not released) Persisty Remote phone app and the site work it will need: phones table in /account/devices, /r/pair page, .well-known files; phone app in internal beta since 2026-11-06; account deletion live at /account/delete since 2026-11-23; new site migrations after 20261104090000"
+description: "Persisty Remote phone app: LAUNCHED with 0.20.0 (2026-12-16), free on every plan, App Store since 2026-12-14 and Google Play since 2026-12-16; history of the plan, the database, the store review and the site pieces (/r/pair done, phones in /account/devices still not); new site migrations after 20261104090000"
 metadata:
   node_type: memory
   type: project
   originSessionId: 776ca16d-ed66-4fd4-9667-ce19883b7b5e
   modified: 2026-11-23T18:12:03.349Z
 ---
+
+**Launched (2026-12-16, release 0.20.0, branch `release/0.20.0`):** free on every plan with a Persisty account (the feature `remote` is on every plan since 2026-12-04, after the App Store's 3.1.1). Store links live in `src/lib/stores.ts` (App Store since 2026-12-14; Google Play's page showed Install on 2026-12-16; a store stays `null` while its page answers 404). The site has the home section `Remote` right after the hero, `/free#remote`, `/docs/remote` (agents group), `/r/pair` (where the computer's QR lands without the app; it never reads the part after #) and `available("remote", "remote")` in plans.ts. On iPhone the phone no longer pauses the queue, switches accounts, schedules requests or shows the + in AI accounts (3.1.1 and 3.1.3); the site lists only what both phones do and never ties the phone to a paid feature. Still not built: phones in `/account/devices`. The privacy policy (legal page, user's decision) still says the app's Excluir conta opens /account/delete, but the phone deletes in the app. The rest of this note is history.
 
 As of 2026-11-02, only planned. Persisty Remote becomes an iPhone and Android app in the stores under MW Tecnologia, as a Pro feature. The app is free and unlocks with a Pro account. It offers no purchase and no purchase link (Apple rule). People sign in by a QR code from the computer or by an e-mail code.
 

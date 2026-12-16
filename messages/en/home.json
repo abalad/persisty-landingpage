@@ -68,6 +68,18 @@
       }
     ]
   },
+  "remote": {
+    "title": "Your agents ask. You answer from your phone.",
+    "body": "Persisty Remote brings the Persisty sessions running on your computer to your phone. When an agent stops to ask for permission or ask a question, you answer from there, and the session goes on.",
+    "points": [
+      "Allow or deny, with the whole command in view",
+      "Answer questions, including the ones with several steps",
+      "Follow each session live and send a new request",
+      "Get a notification when a session needs you, finishes or fails"
+    ],
+    "fine": "Free on every plan, with a Persisty account. Persisty needs to be open on the computer.",
+    "link": "How to connect your phone"
+  },
   "studio": {
     "title": "Every agent in its place",
     "body": "Projects, folders and sessions in one app, with what each agent is doing in plain sight.",
@@ -145,7 +157,7 @@
   },
   "privacy": {
     "title": "Your code stays on your machine",
-    "body": "Works without an account or internet. Code, terminal output and prompts never leave, and every outside call shows up in Settings › Privacy & network.",
+    "body": "Works without an account or internet. Code, terminal output and prompts never leave, except encrypted end to end to a phone you connect to Persisty Remote. Every outside call shows up in Settings › Privacy & network.",
     "link": "Security and privacy"
   },
   "companies": {
