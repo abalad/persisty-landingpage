@@ -53,7 +53,7 @@ O cartão **Avulsas** guarda as sessões que não pertencem a nenhum workspace, 
 
 Para tirar um workspace do projeto, passe o mouse no cartão dele, na faixa de baixo, e clique no X, ou clique no cartão com o botão direito e escolha **Remover do projeto**. O mesmo menu tem **Abrir em** a sua [IDE padrão](/docs/files#abrir-em), quando há uma, e **Mostrar no Finder** (no Windows, **Mostrar no Explorador de Arquivos**; no Linux, **Abrir no gerenciador de arquivos**). **Remover do projeto**, no painel **Detalhes**, e **Remover workspace**, na tela de um workspace sem sessões, fazem o mesmo. O cartão **Avulsas** não tem X nem esse menu.
 
-Antes de remover, o Persisty pergunta. Se o workspace tem sessões abertas, a confirmação diz quantas vão fechar, e o que estiver rodando nelas para. Os arquivos da pasta não mudam, e os worktrees das sessões ficam no disco. Se uma sessão não fechar, o workspace fica no projeto, e o motivo aparece na tela.
+Antes de remover, o Persisty pergunta. Se o workspace tem sessões abertas, a confirmação diz quantas vão fechar. Fechar uma sessão encerra o que roda nela. Os arquivos da pasta não mudam, e os worktrees das sessões ficam no disco. Se uma sessão não fechar, o workspace fica no projeto, e o motivo aparece na tela.
 
 ## Adicionar workspace
 

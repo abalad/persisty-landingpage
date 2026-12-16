@@ -53,7 +53,7 @@ The **Standalone** card holds sessions that do not belong to any workspace, open
 
 To take a workspace out of the project, hover over its card in the bottom strip and click the X, or right-click the card and choose **Remove from project**. The same menu has **Open in** your [default IDE](/docs/files#open-in), when there is one, and **Reveal in Finder** (**Show in File Explorer** on Windows, **Open in File Manager** on Linux). **Remove from project** in the **Details** panel and **Remove workspace** on the screen of a workspace with no sessions do the same. The **Standalone** card has no X and no such menu.
 
-Persisty asks before removing. If the workspace has open sessions, the confirmation says how many will close, and whatever runs in them stops. The folder's files do not change, and the sessions' worktrees stay on disk. If a session doesn't close, the workspace stays in the project and the reason shows on screen.
+Persisty asks before removing. If the workspace has open sessions, the confirmation says how many will close. Closing a session stops whatever runs in it. The folder's files do not change, and the sessions' worktrees stay on disk. If a session doesn't close, the workspace stays in the project and the reason shows on screen.
 
 ## Add a workspace
 

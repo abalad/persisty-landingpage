@@ -39,7 +39,7 @@ Enquanto o mascote estiver fora do app, a tela não apaga nem bloqueia sozinha, 
 
 Vem ligado. Desligue pela xícara no topo do balão (**Deixar a tela apagar**) ou em **Configurações › Aparência › Manter a tela acesa**, que só fica disponível com o mascote fora do app. Como a tela não bloqueia sozinha, recolha o mascote ou bloqueie a tela antes de sair de perto.
 
-No Linux, o pedido vai ao GNOME, ao KDE e aos ambientes com gerenciador de energia, como o XFCE. No KDE, o computador sem suspender ainda não foi conferido numa máquina real.
+No Linux, o pedido vai ao GNOME, ao KDE e aos ambientes com gerenciador de energia, como o XFCE. No KDE, ainda não foi conferido numa máquina real se o computador deixa mesmo de suspender.
 
 ## Plano e limites
 

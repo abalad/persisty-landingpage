@@ -43,7 +43,7 @@ En Windows, con la pantalla escalada al 125% o al 150%, la terminal de las sesio
 
 [**Agregar workspace**](/docs/projects-and-workspaces#agregar-workspace) (*Add workspace*) acepta la carpeta elegida en Windows, como `C:\...`, y una [**Nueva sesión**](/docs/sessions#nueva-sesión) (*New session*) en un workspace de Windows se abre con normalidad desde la 0.9.1.
 
-Todavía se están revisando en uso real: en Windows y Linux, pegar archivos desde y hacia el sistema y el **Deshacer** (*Undo*) de la [eliminación](/docs/files#eliminar); en Windows, el **Deshacer** de la Papelera de reciclaje y los avisos de archivo en uso. La [mascota fuera de la app](/docs/mascot#fuera-de-la-app) camina sobre las ventanas en macOS y Windows, y en Linux se queda donde la dejes. En Linux con KDE, que la computadora no se suspenda con la [pantalla encendida](/docs/mascot#mantener-la-pantalla-encendida) también se está revisando.
+Todavía se están revisando en uso real: en Windows y Linux, pegar archivos desde y hacia el sistema y el **Deshacer** (*Undo*) de la [eliminación](/docs/files#eliminar); en Windows, el **Deshacer** de la Papelera de reciclaje y los avisos de archivo en uso. La [mascota fuera de la app](/docs/mascot#fuera-de-la-app) camina sobre las ventanas en macOS y Windows, y en Linux se queda donde la dejes. En Linux con KDE, también se está revisando si la computadora deja de suspenderse con la [pantalla encendida](/docs/mascot#mantener-la-pantalla-encendida).
 
 En Windows, lo que copias en la terminal llega al portapapeles desde la 0.17.0, y eso todavía se está verificando en una máquina real. Para copiar, usa <kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>C</kbd>; mira [Copiar desde la terminal](/docs/sessions#copiar-desde-la-terminal).
 

@@ -17,7 +17,7 @@ Sessions that went down come back on their own when their rule says so: **Relaun
 
 After a restart, **no process survives**, in any app. What Persisty does is relaunch each session from what it saved about it.
 
-- **Claude Code** sessions come back with `claude --resume` in the same conversation, in the same permission mode and in the folder where the conversation is kept. If Claude Code was working in a worktree of its own (`.claude/worktrees/…`) that still exists, it comes back in that worktree when the conversation started there, and in the session's folder when it started in the session's folder. When Claude Code itself confirms the resume, the report says **Agent resumed**.
+- **Claude Code** sessions come back with `claude --resume` in the same conversation, in the same permission mode and in the folder where the conversation is kept: a Claude Code worktree (`.claude/worktrees/…`) that still exists, if the conversation started there; otherwise the session's folder. When Claude Code itself confirms the resume, the report says **Agent resumed**.
 - **Codex CLI** sessions come back as a plain terminal in their folder, without Codex: by default, Persisty does not learn which conversation to resume. The report says **Relaunched**, as for any agent session with no recorded conversation.
 - **Terminals** come back as a shell in the same folder. The startup command (for example `pnpm dev`) is only typed when the session is created; on a relaunch it does not run again.
 

@@ -22,4 +22,4 @@
 - [Release 0.15.0](release-0-15-0.md) — app v0.15.0 published 2026-11-24; site live 2026-11-26 (main a25c595) with changelog, downloads, docs and the re-recorded Uso de IA video
 - [Release 0.16.0](release-0-16-0.md) — app v0.16.0 published 2026-11-26; site the same day with changelog, downloads, docs (paste history, scratch, Gist, Azure DevOps, Sign in again) and the Markdown video re-recorded
 - [Release 0.17.0](release-0-17-0.md) — app v0.17.0 published 2026-12-02 UTC; site with changelog, downloads and docs (the + menu, skip permissions, Resume conversation, terminal copy); phone notifications left out
-- [Releases 0.18.0, 0.18.1 and 0.19.0](release-0-19-0.md) — 2026-12-13: the three reached the site together (0.18.x had never been pasted); screen kept on, workspace removal from its card, switch not stuck on background work
+- [Releases 0.18.0 to 0.19.1](release-0-19-0.md) — 2026-12-13, written and pushed by the app session (main 5fef6ec): screen kept on, workspace removal from its card, switch not stuck on background work, idle sessions not shown as Working; copy review by the site session on branch copy/0.18-0.19-review
