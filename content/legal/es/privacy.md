@@ -1,7 +1,7 @@
 ---
 title: Política de privacidad
 description: Qué datos guardan el sitio, las apps y Persisty Cloud, dónde quedan, para qué y cómo eliminar la cuenta.
-updated: 2026-12-02
+updated: 2026-12-16
 ---
 
 Persisty se hizo para guardar lo mínimo. La app de escritorio funciona sin cuenta y sin internet, y lo que haces en ella se queda en tu máquina.
@@ -90,7 +90,7 @@ Quien entrega los avisos es Apple, en el iPhone, y Google, en Android. El texto 
 
 La cámara sirve solo para leer el QR de la computadora, y la imagen no sale del celular. Face ID, la huella o el código de bloqueo, que la app puede pedir antes de permitir un pedido de una sesión, los verifica el propio celular; la app solo sabe si salió bien.
 
-Eliminar la cuenta, en [persisty.app/es/account/delete](/account/delete), borra también los datos del celular. En la app, el botón para eliminar la cuenta abre esa misma página.
+Eliminar la cuenta borra también los datos del celular. Puedes eliminarla en la app, en **Perfil › Tu cuenta › Eliminar cuenta** (*Profile › Your account › Delete account*), o en el sitio, en [persisty.app/es/account/delete](/account/delete).
 
 ## Tus derechos
 

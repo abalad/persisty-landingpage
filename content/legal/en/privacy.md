@@ -1,7 +1,7 @@
 ---
 title: Privacy policy
 description: What data the website, the apps and Persisty Cloud keep, where it is stored, what it is for and how to delete your account.
-updated: 2026-12-02
+updated: 2026-12-16
 ---
 
 Persisty is built to keep as little as possible. The desktop app works without an account and without internet, and what you do in it stays on your machine.
@@ -90,7 +90,7 @@ Notifications are delivered by Apple on iPhone and by Google on Android. The tex
 
 The camera is used only to read the QR code on your computer, and the image never leaves the phone. Face ID, a fingerprint or the phone's passcode, which the app may ask for before allowing a request from a session, are checked by the phone itself; the app only learns whether it worked.
 
-Deleting your account, at [persisty.app/en/account/delete](/account/delete), also deletes the phone's data. In the app, **Delete account** opens that same page.
+Deleting your account also deletes the phone's data. You can delete it in the app, in **Profile › Your account › Delete account**, or on the site, at [persisty.app/en/account/delete](/account/delete).
 
 ## Your rights
 

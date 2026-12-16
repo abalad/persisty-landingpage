@@ -102,6 +102,11 @@ describe("site copy", () => {
       expect(text, locale).toMatch(section[locale]);
       for (const item of lists[locale]) expect(text, locale).toMatch(item);
       expect(text, locale).toMatch(/\]\(\/account\/delete\)/);
+      // The phone deletes the account in the app (iPhone build 3, Android
+      // versionCode 3); the page stays the other way to do it.
+      const inApp = { "pt-BR": /Perfil › Sua conta › Excluir conta/, en: /Profile › Your account › Delete account/, es: /Perfil › Tu cuenta › Eliminar cuenta/ } as const;
+      expect(text, locale).toMatch(inApp[locale]);
+      expect(text, locale).not.toMatch(/abre essa mesma página|opens that same page|abre esa misma página/);
       // Remote is still planned: no store, no download, no pairing page.
       expect(text, locale).not.toMatch(/App Store|Google Play|Play Store|TestFlight|apps\.apple\.com|play\.google\.com|\/r\/pair/i);
     }
