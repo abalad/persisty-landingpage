@@ -174,7 +174,7 @@ Todas as teclas do mapa do editor e do Persisty, por extenso e com busca. Nada s
 
 ## Conta
 
-Esta aba só aparece com a conta do Persisty Cloud conectada. Ela mostra o **E-mail**, o **Plano**, a **Licença**, que diz **válida** ou **atenção** e até quando funciona sem internet, e os **Recursos do plano**; no plano grátis, a linha **Assinatura** tem **Ver planos**. Embaixo ficam **Atualizar licença** e **Sair da conta**. Com a conta conectada, o rodapé de Configurações mostra o e-mail, o plano e **Gerenciar conta**, que abre esta aba; sem conta, ele tem **Entrar** e **Criar conta grátis**. Veja [Conta e licença](/docs/account-and-license#plano-e-recursos).
+Esta aba só aparece com a conta do Persisty Cloud conectada. Ela mostra o **E-mail**, o **Plano**, a **Licença**, que diz **válida** ou **atenção** e até quando funciona sem internet, e os **Recursos do plano**; no plano grátis, a linha **Assinatura** tem **Ver planos**. Embaixo ficam **Atualizar licença** e **Sair da conta**. O grupo **Celular** conecta e desconecta o [Persisty Remote](/docs/remote#conectar-o-celular), com **Conectar celular** e a lista dos celulares da conta. Com a conta conectada, o rodapé de Configurações mostra o e-mail, o plano e **Gerenciar conta**, que abre esta aba; sem conta, ele tem **Entrar** e **Criar conta grátis**. Veja [Conta e licença](/docs/account-and-license#plano-e-recursos).
 
 ## Sobre
 

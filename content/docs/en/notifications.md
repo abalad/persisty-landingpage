@@ -25,4 +25,4 @@ If the system notification does not show, check that Persisty is allowed in the 
 
 ## Plan and limits
 
-Notifications are on the free plan and come while Persisty is open. They rely on Claude Code's hooks: by default, Codex CLI does not send its state to Persisty and gives no notices.
+Notifications are on the free plan and come while Persisty is open. To get notifications on your phone, see [Persisty Remote](/docs/remote#notifications). They rely on Claude Code's hooks: by default, Codex CLI does not send its state to Persisty and gives no notices.

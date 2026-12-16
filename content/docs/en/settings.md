@@ -174,7 +174,7 @@ Every key of the editor keymap and of Persisty, in words and searchable. Nothing
 
 ## Account
 
-This tab shows only with the Persisty Cloud account signed in. It shows the **E-mail**, the **Plan**, the **License**, which says **valid** or **attention** and until when it works offline, and the **Plan features**; on the free plan, the **Subscription** row has **See plans**. Below are **Refresh license** and **Sign out**. While you are signed in, the Settings footer shows the e-mail, the plan and **Manage account**, which opens this tab; without an account, it has **Sign in** and **Create free account**. See [Account and licence](/docs/account-and-license#plan-and-features).
+This tab shows only with the Persisty Cloud account signed in. It shows the **E-mail**, the **Plan**, the **License**, which says **valid** or **attention** and until when it works offline, and the **Plan features**; on the free plan, the **Subscription** row has **See plans**. Below are **Refresh license** and **Sign out**. The **Phone** group connects and disconnects [Persisty Remote](/docs/remote#connect-the-phone), with **Connect phone** and the list of the account's phones. While you are signed in, the Settings footer shows the e-mail, the plan and **Manage account**, which opens this tab; without an account, it has **Sign in** and **Create free account**. See [Account and licence](/docs/account-and-license#plan-and-features).
 
 ## About
 

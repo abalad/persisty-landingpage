@@ -19,7 +19,7 @@ Las sesiones tienen su propia página, [Sesiones y terminales](/docs/sessions). 
 
 ![Cambio de la pestaña de la sesión api a web, después al workspace atlas-site en la lista de workspaces y, por último, del proyecto Atlas a Nimbus en la barra de proyectos de la izquierda.](/docs-media/projects-and-workspaces/projetos.mp4)
 
-Cada proyecto es un bloque con las dos primeras letras del nombre. Un punto en la esquina del bloque dice cómo está el proyecto: amarillo cuando un agente terminó y te espera o pide permiso, azul cuando un agente está trabajando, verde cuando hay sesiones corriendo, y un anillo hueco cuando hay sesiones por restaurar. El punto muestra lo más urgente, y al pasar el puntero dice lo mismo en palabras, como "2 waiting for you".
+Cada proyecto es un bloque con las dos primeras letras del nombre. Un punto en la esquina del bloque dice cómo está el proyecto: amarillo cuando un agente pide permiso o hace una pregunta, azul cuando un agente está trabajando, verde cuando hay sesiones corriendo, incluso un agente que solo terminó su respuesta, y un anillo hueco cuando hay sesiones por restaurar. El punto muestra lo más urgente, y al pasar el puntero dice lo mismo en palabras, como "2 waiting for you".
 
 Presiona <kbd>⌘</kbd> <kbd>B</kbd> para expandir la barra. Expandida, muestra el nombre y el estado de cada proyecto y la lista de **Agentes** (*Agents*), con el estado y el workspace de cada uno; el filtro alterna entre **Proyecto** (*Project*) y **Todos** (*All*). Cambia de proyecto con <kbd>⌘</kbd> <kbd>1</kbd> a <kbd>⌘</kbd> <kbd>9</kbd>. En Windows y Linux, que están en versión preliminar, usa <kbd>Ctrl</kbd> en lugar de <kbd>⌘</kbd>.
 

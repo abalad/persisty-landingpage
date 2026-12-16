@@ -10,7 +10,7 @@ Como ler:
 
 ## Páginas
 
-Lista final: 37 páginas em seis grupos. Parte da lista da spec; o inventário acrescentou `agent-access` (ver o relatório da Tarefa 1), e a 0.14.0 acrescentou `code-navigation`, `usages-and-refactoring` e `local-history`.
+Lista final: 38 páginas em seis grupos. Parte da lista da spec; o inventário acrescentou `agent-access` (ver o relatório da Tarefa 1), a 0.14.0 acrescentou `code-navigation`, `usages-and-refactoring` e `local-history`, e a 0.20.0, `remote`.
 
 | Slug | Grupo | Título pt-BR |
 |---|---|---|
@@ -22,6 +22,7 @@ Lista final: 37 páginas em seis grupos. Parte da lista da spec; o inventário a
 | `board` | `agents` | Quadro |
 | `mascot` | `agents` | Mascote |
 | `notifications` | `agents` | Notificações |
+| `remote` | `agents` | Persisty Remote |
 | `ai-accounts` | `agents` | Contas de IA e rodízio |
 | `usage-and-quota` | `agents` | Uso, custo e quota |
 | `queue` | `agents` | Fila de pedidos |
@@ -465,6 +466,17 @@ Lista final: 37 páginas em seis grupos. Parte da lista da spec; o inventário a
 | Corrigido: um conector usado fora da conversa (um plugin que procura a issue no Jira) não deixa a sessão em Trabalhando | agents#trabalho-em-segundo-plano | coberto |
 | As sessões que estavam presas assim voltam ao estado certo ao abrir o Persisty | agents#trabalho-em-segundo-plano | coberto |
 
+## 0.20.0
+
+| Item | Página | Situação |
+|---|---|---|
+| Persisty Remote, grátis em todos os planos: conectar em Configurações › Conta › Celular, pelo QR ou pelo e-mail | remote#conectar-o-celular | coberto |
+| O app na App Store e no Google Play | remote#baixar | coberto |
+| Pelo celular: acompanhar as sessões, responder pedidos de permissão e perguntas, receber avisos | remote#o-que-dá-para-fazer-pelo-celular | coberto |
+| O Persisty precisa estar aberto no computador | remote#plano-e-limites | coberto |
+| Corrigido: âmbar no cartão do workspace e no ponto do projeto só para permissão ou pergunta | projects-and-workspaces#barra-de-projetos | coberto |
+| Corrigido: as sessões de agente encontram o `node` do nvm (PATH do shell no Mac e no Linux) | troubleshooting#um-plugin-do-claude-code-diz-node-command-not-found | coberto |
+
 ## Configurações
 
 As abas, na ordem do app: Interface (Aparência, Workspace, Notificações), Código (Editor, Terminal, Arquivos), Agentes (Agentes, Contas de IA, Voz), Conexões (Integrações, Servidores MCP, Uso de IA, Privacidade e rede), Persisty (Atalhos, Conta, Sobre). A aba Conta só aparece com a sessão iniciada.
@@ -544,6 +556,7 @@ As abas, na ordem do app: Interface (Aparência, Workspace, Notificações), Có
 | Conta › E-mail, plano, assinatura e recursos do plano | account-and-license#plano-e-recursos | coberto |
 | Conta › Licença (validade, Atualizar licença) | account-and-license#licença | coberto |
 | Conta › Ver planos | pro#assinar | coberto |
+| Conta › Celular (Conectar celular, código QR, Desconectar) | remote#conectar-o-celular | coberto |
 | Sobre › Versão e sistema | settings#sobre | coberto |
 | Sobre › Pasta de dados (Mostrar no Finder) | settings#sobre | coberto |
 | Sobre › Procurar atualizações | updates#atualizar-no-app | coberto |
@@ -595,6 +608,7 @@ Vídeos das páginas, gravados com o gravador do app (`scripts/docs-media/`) na 
 | `local-history` | O modo demonstração (`ipc.mock.ts`) não tem as chamadas do histórico local, como `historyList` e `historyRead`. |
 | `search` | A **Busca** nos arquivos aparece no vídeo do painel lateral, em `sessions`, com a busca por `Header`. |
 | `notes` | Um bloco de texto por projeto: um vídeo mostraria só alguém digitando. |
+| `remote` | A página fala do app do celular, que o gravador do app do computador não captura. A tela **Ao vivo** do celular aparece desenhada na home e na página do plano grátis. |
 | `mcp-servers` | A tela **Servidores MCP**, com a busca no registro oficial, aparece no vídeo de `privacy-and-network`. |
 | `agent-access` | O agente usa essas ferramentas dentro da conversa dele, no terminal, e o modo demonstração não roda um agente de verdade. |
 | `pro` | Lista o que o Pro acrescenta e como assinar. A assinatura acontece no site, fora do app, e os recursos têm vídeo nas próprias páginas, menos **Verificar ao terminar** (veja `verify`). |

@@ -25,4 +25,4 @@ Se a notificação do sistema não aparecer, confira se o Persisty está liberad
 
 ## Plano e limites
 
-As notificações são do plano grátis e saem com o Persisty aberto. Elas dependem dos hooks do Claude Code: por padrão, o Codex CLI não manda o estado ao Persisty e não gera avisos.
+As notificações são do plano grátis e saem com o Persisty aberto. Para receber avisos no celular, veja [Persisty Remote](/docs/remote#avisos). Elas dependem dos hooks do Claude Code: por padrão, o Codex CLI não manda o estado ao Persisty e não gera avisos.

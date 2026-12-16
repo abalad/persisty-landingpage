@@ -11,7 +11,7 @@ O Persisty é local: [projetos](/docs/projects-and-workspaces), [sessões](/docs
 
 No topo da tela, o grupo **Privacidade** diz que a **Telemetria** está desligada, que os **Dados das sessões** ficam nesta máquina e que as **Integrações externas** são opcionais.
 
-Código, saída de terminal e prompts nunca saem da sua máquina pelo Persisty, a não ser os commits que você mesmo manda enviar ao remoto do seu repositório git. Os agentes falam com os provedores deles, e com os [servidores MCP](/docs/mcp-servers) que você ligar ao projeto, como fariam sem o Persisty. O [ditado por voz](/docs/voice) roda no computador, e o áudio não sai dele. Os programas do terminal podem escrever na área de transferência, só com o Persisty em foco e o terminal na tela, mas nunca lê-la; veja [Copiar do terminal](/docs/sessions#copiar-do-terminal).
+Código, saída de terminal e prompts nunca saem da sua máquina pelo Persisty, a não ser os commits que você mesmo manda enviar ao remoto do seu repositório git e o que vai, cifrado de ponta a ponta, para um celular que você conectar ao [Persisty Remote](/docs/remote). Os agentes falam com os provedores deles, e com os [servidores MCP](/docs/mcp-servers) que você ligar ao projeto, como fariam sem o Persisty. O [ditado por voz](/docs/voice) roda no computador, e o áudio não sai dele. Os programas do terminal podem escrever na área de transferência, só com o Persisty em foco e o terminal na tela, mas nunca lê-la; veja [Copiar do terminal](/docs/sessions#copiar-do-terminal).
 
 O site persisty.app usa o Google Analytics só depois que você clica em **Aceitar** no aviso de cookies. Isso vale para o site, não para o app. Mais detalhes em [Segurança](/security) e na [Política de privacidade](/privacy).
 
@@ -27,6 +27,7 @@ O app só fala com fora para:
 - baixar um [servidor de linguagem](/docs/editor#o-servidor-da-linguagem) quando o editor precisa de um que não está no projeto nem no sistema: o Node de `nodejs.org`, os pacotes do npm de `registry.npmjs.org` (ou do registro do seu `.npmrc`) e o rust-analyzer do GitHub;
 - baixar o [modelo de voz](/docs/voice#modelo-de-voz) do ditado de `huggingface.co`, quando você clica em **Baixar** em **Configurações › Voz**;
 - em **Configurações › Servidores MCP**, [buscar no registro oficial de MCP](/docs/mcp-servers#buscar-no-registro-oficial) (`registry.modelcontextprotocol.io`) o nome que você digita e baixar os ícones dos servidores; em **Testar**, pedir a um servidor remoto que inicie a conexão, com as credenciais que você deu a ele;
+- com um celular conectado ao [Persisty Remote](/docs/remote), trocar com ele as sessões, os pedidos e os avisos, cifrados de ponta a ponta, pelo servidor do Persisty Cloud; os avisos chegam ao celular pela Apple ou pelo Google;
 - [procurar versões novas](/docs/updates) no GitHub, ao abrir, a cada 6 horas e quando você pede, e baixar a atualização quando você clica em **Instalar e reiniciar**. Dá para desligar a procura automática em [**Configurações › Sobre**](/docs/settings#sobre).
 
 Um recurso em prévia que você ligar pode fazer outras chamadas, e elas também aparecem no [registro de rede](#registro-de-rede).
